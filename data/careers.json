@@ -1,0 +1,4342 @@
+{
+  "articles": [
+    {
+      "slug": "finance-career-paths",
+      "title": "Finance career paths: what the different roles actually do",
+      "description": "Compare trading, quantitative research, investment banking, asset management, risk and corporate finance by work, skills and entry route.",
+      "answer": "Choose the work before the job title. A useful first decision is whether you want to study investments, price and trade markets, advise on transactions, build systems or manage a business’s finances.",
+      "sections": [
+        {
+          "title": "A map of the main career paths",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Path</th><th scope=\"col\">What the work involves</th><th scope=\"col\">Evidence to build</th></tr></thead><tbody><tr><th scope=\"row\">Sales & trading</th><td>Pricing products, serving institutional clients and managing market exposure. Sales and trading have distinct responsibilities.</td><td>A clear market view, probability fluency and an explanation of risk.</td></tr><tr><th scope=\"row\">Quantitative research</th><td>Testing mathematical and statistical ideas using data.</td><td>A reproducible research project with realistic evaluation.</td></tr><tr><th scope=\"row\">Quant development</th><td>Building research platforms, pricing tools and reliable trading software.</td><td>Well-tested code and evidence of software design decisions.</td></tr><tr><th scope=\"row\">Investment banking</th><td>Supporting capital raising and transactions such as mergers and acquisitions.</td><td>Accounting, valuation and concise company analysis.</td></tr><tr><th scope=\"row\">Asset management & investment research</th><td>Studying securities and portfolios to support investment decisions.</td><td>A sourced investment thesis with valuation and downside cases.</td></tr><tr><th scope=\"row\">Risk & model validation</th><td>Challenging exposures, assumptions and models.</td><td>A model critique, stress test or risk-analysis project.</td></tr><tr><th scope=\"row\">Corporate finance / FP&A</th><td>Planning budgets, forecasting and explaining business performance.</td><td>A driver-based forecast and a useful management dashboard.</td></tr><tr><th scope=\"row\">Wealth management</th><td>Understanding client needs and supporting portfolio and relationship work.</td><td>Communication, investment fundamentals and client-facing experience.</td></tr></tbody></table></div>"
+        },
+        {
+          "title": "Three questions that narrow the choice",
+          "body": "<ol><li><strong>What problems do you like?</strong> Comparing companies points toward research; experimenting with data toward quantitative work; writing reliable systems toward engineering.</li><li><strong>What can you demonstrate today?</strong> Use evidence from study, work or projects. You do not need an impressive title to show sound reasoning.</li><li><strong>Which trade-offs suit you?</strong> Compare the team’s daily tasks, feedback cycle, client contact and working pattern. Ask about the specific desk rather than relying on industry stereotypes.</li></ol>"
+        },
+        {
+          "title": "Entry routes and adjacent roles",
+          "body": "<p>Search for internships and graduate programmes if your graduation date fits. Experienced applicants should also search for the specific skill they bring: data engineering, software, accounting, risk or a particular product. A move into an adjacent role can be sensible when the work itself appeals to you; it is not an automatic transfer into trading.</p><p>For each route, read five actual job descriptions. Highlight repeated tasks and requirements. Make two lists: things you can already prove, and gaps you can close with a focused project.</p>"
+        },
+        {
+          "title": "Your next step",
+          "body": "<p>Choose two paths, then compare one real vacancy in each. Write a short answer to: “What would I do in this role, and what evidence makes me a credible applicant?” If that answer is vague, do more role research before buying a course or qualification.</p><p><a href=\"/careers/quant-trader-vs-researcher-vs-developer/\">Compare the three main quant roles</a> or <a href=\"/careers/how-to-get-a-job-in-finance/\">build an application plan</a>.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Is trading the same as investment banking?",
+          "No. Markets teams focus on financial instruments, clients and risk. Investment banking teams typically work on financing and corporate transactions. The application preparation differs."
+        ],
+        [
+          "Do all finance jobs require coding?",
+          "No. Programming is central to many quantitative and engineering roles. Other jobs place greater emphasis on accounting, valuation, sales or client relationships. Read the role requirements."
+        ],
+        [
+          "Which finance career pays the most?",
+          "Compensation varies widely within each path. Compare the specific role, seniority, firm and bonus structure rather than choosing from headline maximum salaries."
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford Careers: quantitative finance",
+          "https://www.ox.ac.uk/careers/careers-guidance/explore-careers/sectors-and-occupations/quantitative-finance"
+        ],
+        [
+          "Société Générale: global banking and investor solutions",
+          "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions"
+        ]
+      ],
+      "related": [
+        "quant-trader-vs-researcher-vs-developer",
+        "how-to-get-a-job-in-finance"
+      ],
+      "category": "Career guide",
+      "minutes": 3
+    },
+    {
+      "slug": "quant-trader-vs-researcher-vs-developer",
+      "title": "Quant trader vs researcher vs developer: which role fits you?",
+      "description": "Understand the differences between quantitative trading, quantitative research and quant development, with project ideas and interview preparation.",
+      "answer": "The distinction is the problem you spend most of your time solving: trading decisions and risk, evidence for a research hypothesis, or software that makes research and trading reliable. At some firms these responsibilities overlap.",
+      "sections": [
+        {
+          "title": "Compare the work",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">Typical focus</th><th scope=\"col\">A useful project</th><th scope=\"col\">Preparation</th></tr></thead><tbody><tr><th scope=\"row\">Quant trader</th><td>Pricing, execution, positions and risk.</td><td>A simple market-making simulator that reports inventory and execution costs.</td><td>Probability, expected value, market reasoning and explaining decisions.</td></tr><tr><th scope=\"row\">Quant researcher</th><td>Data, hypotheses, modelling and experimental design.</td><td>A time-ordered study with a baseline, held-out data and realistic costs.</td><td>Statistics, linear algebra, coding and research discussion.</td></tr><tr><th scope=\"row\">Quant developer</th><td>Reliable software, data and performance.</td><td>A tested event-driven backtester or a profiling study.</td><td>Algorithms, software design, debugging and the relevant language.</td></tr></tbody></table></div>"
+        },
+        {
+          "title": "Why job descriptions matter more than labels",
+          "body": "<p>A bank pricing quant can spend much of the day on derivatives models and working with a desk. A systematic researcher may study predictive signals across large datasets. Both can be called a quantitative analyst. Read the responsibilities, the team description and the tools before deciding whether a title matches your interests.</p><p>Jane Street explicitly describes overlap between research, technology and trading. That is a reason to ask how a particular team divides work, rather than to assume the boundaries are identical everywhere.</p>"
+        },
+        {
+          "title": "Choose the evidence that fits",
+          "body": "<ul><li><strong>Trading:</strong> explain a decision under uncertainty, including how you would change it when new information arrives.</li><li><strong>Research:</strong> explain the hypothesis, data timing, baseline, result and strongest reason the conclusion might fail.</li><li><strong>Development:</strong> explain interfaces, failure modes, tests and the performance bottleneck. Fast code with incorrect results is not a useful trading system.</li></ul><p>Use one project to explore different directions. A pricing simulation can become a trading discussion about exposure, a research discussion about assumptions, or an engineering discussion about numerical accuracy. Make the emphasis match the job.</p>"
+        },
+        {
+          "title": "Questions to ask a prospective team",
+          "body": "<ul><li>What does a normal week look like for someone joining this role?</li><li>Who decides whether a research idea is ready for production?</li><li>How much time goes into data cleaning, software and monitoring?</li><li>How are new joiners trained, and how is their work reviewed?</li><li>What distinguishes someone who succeeds after the first year?</li></ul><p><a href=\"/careers/quant-finance-projects/\">Build a project with a clear research and engineering standard</a>.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Can a developer become a researcher?",
+          "It can happen, but it depends on the firm, team needs and the person’s research skills. Apply to development because you want that work; do not treat a transfer as guaranteed."
+        ],
+        [
+          "Do I need a PhD for quantitative research?",
+          "Some research roles require or prefer a PhD; others accept bachelor’s or master’s graduates. The mathematical depth, research focus and employer determine the requirements."
+        ],
+        [
+          "Is Python enough for a quant job?",
+          "Python can support substantial research work. Some engineering roles require C++ or another language. Programming alone is insufficient without the maths, judgement or software skills the role needs."
+        ]
+      ],
+      "sources": [
+        [
+          "Oxford Careers: quantitative finance",
+          "https://www.ox.ac.uk/careers/careers-guidance/explore-careers/sectors-and-occupations/quantitative-finance"
+        ],
+        [
+          "Jane Street: London quantitative trader role",
+          "https://www.janestreet.com/join-jane-street/position/8576270002/"
+        ],
+        [
+          "Société Générale: quantitative analyst",
+          "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions/quantitative-analyst"
+        ]
+      ],
+      "related": [
+        "quant-finance-projects",
+        "finance-interview-preparation"
+      ],
+      "category": "Roles explained",
+      "minutes": 3
+    },
+    {
+      "slug": "how-to-get-a-job-in-finance",
+      "title": "How to get a job in finance: a practical application plan",
+      "description": "Choose a finance role, build relevant evidence and organise applications across London, New York, Paris and Dubai.",
+      "answer": "Pick a role and city, identify employers that recruit for your level, and build evidence against real job requirements. Keep preparation and applications moving together; waiting until you feel completely ready can mean missing an intake.",
+      "sections": [
+        {
+          "title": "Start with a role, a city and an entry route",
+          "body": "<p>“Finance” is too broad for one CV or preparation plan. Choose a primary role family and one adjacent option. Then select the geography where your experience, language skills, eligibility and employer opportunities make sense.</p><p>A student internship, a graduate programme and an experienced-hire vacancy are different routes. Read the graduation window and eligibility before spending hours preparing an application. Use the <a href=\"/careers/finance-career-paths/\">career-path comparison</a> if you have not selected a direction.</p>"
+        },
+        {
+          "title": "A four-week plan you can adapt",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Week</th><th scope=\"col\">Focus</th><th scope=\"col\">Output</th></tr></thead><tbody><tr><th scope=\"row\">1</th><td>Map the target</td><td>Read ten relevant job descriptions. Create a shortlist and record deadlines and eligibility.</td></tr><tr><th scope=\"row\">2</th><td>Build proof</td><td>Prepare one relevant project or work example and a role-specific CV. Submit suitable applications as they open.</td></tr><tr><th scope=\"row\">3</th><td>Practise and speak to people</td><td>Run two mock interviews. Ask alumni or practitioners focused questions about the work.</td></tr><tr><th scope=\"row\">4</th><td>Review the evidence</td><td>Check where applications stop progressing. Improve targeting, written evidence or interview delivery accordingly.</td></tr></tbody></table></div>"
+        },
+        {
+          "title": "Make your CV answer the employer’s question",
+          "body": "<p>For each requirement, identify a credible example: a model you tested, a system you built, a client problem you solved or a process you improved. Describe your contribution and the result. Quantify outcomes only when the numbers are accurate and explainable.</p><p>Replace “passionate about financial markets” with something a reviewer can assess: what you studied, built, analysed or learned. <a href=\"/careers/finance-cv/\">Use the CV guide and example rewrites</a>.</p>"
+        },
+        {
+          "title": "Use networking to learn and improve targeting",
+          "body": "<p>A useful outreach message has a reason for contacting that person and a small, specific request. For example: “I’m comparing pricing research and model validation roles. Your move between those teams caught my attention. Would you be open to a short conversation about the differences?”</p><p>Respect a non-response. If you speak, arrive with questions that a job description cannot answer. A conversation can improve your understanding; it does not guarantee a referral.</p>"
+        },
+        {
+          "title": "Diagnose the bottleneck",
+          "body": "<ul><li><strong>No interviews:</strong> revisit eligibility, role fit and how clearly the CV demonstrates the requirements.</li><li><strong>Early assessment failures:</strong> practise the actual tested skills under time pressure.</li><li><strong>Technical interview failures:</strong> record gaps, revise fundamentals and practise explaining solutions.</li><li><strong>Late-stage rejections:</strong> review motivation, communication and team fit without assuming one rejection reveals the whole market.</li></ul><p>Use the <a href=\"/careers/firms/\">employer directory</a> and <a href=\"/careers/application-tracker.csv\">downloadable tracker</a> to keep applications organised.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Can I get into finance without a finance degree?",
+          "Some roles recruit people from mathematics, science, engineering and other backgrounds. You still need evidence of the skills required for that specific job. A different degree is not a universal barrier or a guarantee of access."
+        ],
+        [
+          "Should I finish a certification before applying?",
+          "Only delay an application if the qualification is actually required. Otherwise, apply within the deadline while building relevant knowledge and evidence."
+        ],
+        [
+          "How many firms should I apply to?",
+          "Build a manageable shortlist of suitable roles. Eligibility, relevance and preparation matter more than an arbitrary target number."
+        ]
+      ],
+      "sources": [
+        [
+          "Goldman Sachs careers",
+          "https://www.goldmansachs.com/careers"
+        ],
+        [
+          "Bank of America student programmes",
+          "https://careers.bankofamerica.com/en-us/students"
+        ],
+        [
+          "Société Générale internships",
+          "https://careers.societegenerale.com/en/internships-trainee-programs"
+        ]
+      ],
+      "related": [
+        "finance-cv",
+        "finance-interview-preparation"
+      ],
+      "category": "Career guide",
+      "minutes": 3
+    },
+    {
+      "slug": "how-to-get-into-trading",
+      "title": "How to get into trading: banks, market makers and systematic firms",
+      "description": "Compare entry routes into institutional trading, the skills to prepare and the evidence to build before applying.",
+      "answer": "First decide which kind of trading interests you. Client-facing bank desks, electronic market makers and systematic investment teams can all trade, but their responsibilities and hiring assessments differ.",
+      "sections": [
+        {
+          "title": "Separate the main routes",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Route</th><th scope=\"col\">What to investigate</th><th scope=\"col\">Preparation to prioritise</th></tr></thead><tbody><tr><th scope=\"row\">Bank markets team</th><td>Product, client activity, pricing, hedging and desk responsibilities.</td><td>Market awareness, product basics, numeracy and clear reasoning about risk.</td></tr><tr><th scope=\"row\">Market maker / proprietary firm</th><td>How the team prices instruments, manages inventory and automates decisions.</td><td>Probability, expected value, coding where required and collaborative problem solving.</td></tr><tr><th scope=\"row\">Systematic investment team</th><td>Research process, data horizon, execution and portfolio construction.</td><td>Statistics, research design, coding and realistic evaluation.</td></tr></tbody></table></div>"
+        },
+        {
+          "title": "Build foundations that transfer",
+          "body": "<p>Work on probability, conditional reasoning and expected value. Practise stating assumptions, checking a result and updating your view. Learn how an order book works and why transaction costs, liquidity and inventory change a trading decision.</p><p>For a market discussion, prepare one idea with a mechanism, a catalyst and a reason it could be wrong. Being able to defend and revise a simple argument is more useful than reciting a long market summary.</p>"
+        },
+        {
+          "title": "Make a small project convincing",
+          "body": "<p>A beginner market-making project can quote a bid and ask around a simulated fair value. Introduce fills, track inventory and mark the position over time. Then ask what happens when prices trend, fills become one-sided or costs rise. Explain what is simulated and what the exercise cannot establish.</p><p>For a systematic project, begin with a simple hypothesis and a baseline. Split the data by time before exploring the test period. Include fees and turnover. A positive chart without those controls is weak evidence. <a href=\"/careers/quant-finance-projects/\">See the project briefs</a>.</p>"
+        },
+        {
+          "title": "Apply through the right channel",
+          "body": "<p>Use employer internships, graduate roles or experienced vacancies appropriate to your background. Confirm the location and graduation requirements on the actual posting. A firm’s office in a city does not mean its trading team is hiring there.</p><p>Institutional employment and paid funded-account evaluations are different propositions. If your goal is a salaried role, search official employer careers pages and assess the employment terms.</p>"
+        },
+        {
+          "title": "Prepare to explain, not just calculate",
+          "body": "<ul><li>Say what you know and what you need to assume.</li><li>Start with a simple case before generalising.</li><li>Check units, signs and whether an answer is plausible.</li><li>Respond constructively to hints and new information.</li><li>Be ready to discuss a mistake in your own project.</li></ul><p><a href=\"/careers/finance-interview-preparation/\">Use the interview preparation guide</a> and <a href=\"/careers/firms/\">build a firm shortlist</a>.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Do I need a profitable personal trading record?",
+          "Do not assume so. Institutional roles assess different skills, and many entry routes focus on reasoning and learning potential. A personal record can also be difficult to interpret without risk and cost information."
+        ],
+        [
+          "Does a funded trading challenge count as a finance job?",
+          "A paid evaluation or funded-account product is different from an employment offer. Check the contract, fees and nature of the relationship."
+        ],
+        [
+          "Do all trading interviews use mental maths?",
+          "Assessment methods differ. Read the employer’s preparation material and role requirements, then practise the skills relevant to that process."
+        ]
+      ],
+      "sources": [
+        [
+          "Jane Street: quantitative trader, London",
+          "https://www.janestreet.com/join-jane-street/position/8576270002/"
+        ],
+        [
+          "Jane Street: recruiting overview",
+          "https://www.janestreet.com/join-jane-street/overview/"
+        ],
+        [
+          "Société Générale: trader role",
+          "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions/trader"
+        ]
+      ],
+      "related": [
+        "quant-finance-projects",
+        "finance-interview-preparation"
+      ],
+      "category": "Career guide",
+      "minutes": 3
+    },
+    {
+      "slug": "finance-cv",
+      "title": "Finance CV guide: show evidence that fits the role",
+      "description": "Write a clearer finance CV for trading, research, engineering or analyst applications, with practical example rewrites.",
+      "answer": "A useful CV makes the match easy to see: what you did, how you did it and why it matters for the role. Use the employer’s requirements to decide what earns space.",
+      "sections": [
+        {
+          "title": "Build a readable structure",
+          "body": "<p>For an early-career application, start with a concise layout that makes education, experience, projects and technical skills easy to scan. Follow any employer-specific format or length instructions. Put the most relevant evidence where it can be found quickly.</p><ul><li><strong>Education:</strong> degree, institution, dates and relevant results or coursework.</li><li><strong>Experience:</strong> your contribution, tools and a defensible outcome.</li><li><strong>Projects:</strong> problem, method, evaluation and a link if the work is shareable.</li><li><strong>Skills:</strong> languages and tools you can discuss or demonstrate.</li></ul>"
+        },
+        {
+          "title": "Turn vague statements into evidence",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Vague</th><th scope=\"col\">More useful structure</th></tr></thead><tbody><tr><th scope=\"row\">Worked on financial models</th><td>Built a [model type] for [decision], tested [assumptions] and explained [finding or limitation].</td></tr><tr><th scope=\"row\">Excellent Python skills</th><td>Used Python to [task], added [checks] and documented [result].</td></tr><tr><th scope=\"row\">Interested in quantitative trading</th><td>Built a simulated quoting model; compared inventory and results under [scenarios].</td></tr><tr><th scope=\"row\">Helped with company research</th><td>Analysed [drivers] using [sources], then presented [conclusion] and [downside case].</td></tr></tbody></table></div><p>These are writing structures, not achievements to copy. Fill them with your own work. If a result cannot be measured reliably, describe the output and quality checks rather than inventing a percentage improvement.</p>"
+        },
+        {
+          "title": "Tailor the same background honestly",
+          "body": "<p>For a research application, foreground experiment design, uncertainty and data work. For engineering, foreground software correctness, architecture and performance. For a markets role, make product understanding, decision-making and communication visible.</p><p>Keep dates, titles and facts consistent across versions. Tailoring means selecting relevant evidence and explaining it clearly, not changing your history.</p>"
+        },
+        {
+          "title": "Check it before submitting",
+          "body": "<ul><li>Can a reader see the target role from the evidence?</li><li>Does every technical skill correspond to work you can explain?</li><li>Are dates and qualifications accurate?</li><li>Do project links work without special permissions?</li><li>Have you removed confidential client or employer information?</li><li>Does the exported PDF remain readable on a small screen?</li></ul><p>Ask someone to read it for thirty seconds, then describe what they think you can do. If their answer misses your strongest relevant skill, adjust the hierarchy.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Should I use a designed CV template?",
+          "Use a layout that keeps text readable and sections easy to follow. Follow employer instructions. Elaborate graphics rarely replace clear evidence."
+        ],
+        [
+          "What if I have no finance experience?",
+          "Use relevant academic work, software projects, research, part-time work or other experience. Explain transferable evidence rather than pretending it was a finance role."
+        ],
+        [
+          "Can I include a simulated trading project?",
+          "Yes, if you label it as simulated and can explain its assumptions, costs and limitations. Do not describe simulated outcomes as live investment performance."
+        ]
+      ],
+      "sources": [
+        [
+          "Bank of America: hiring process",
+          "https://careers.bankofamerica.com/en-us/join-us/hiring-process"
+        ],
+        [
+          "Jane Street: recruiting overview",
+          "https://www.janestreet.com/join-jane-street/overview/"
+        ]
+      ],
+      "related": [
+        "quant-finance-projects",
+        "how-to-get-a-job-in-finance"
+      ],
+      "category": "Applications",
+      "minutes": 3
+    },
+    {
+      "slug": "quant-finance-projects",
+      "title": "Quant finance projects that show how you think",
+      "description": "Four practical project briefs for quant research, trading and development applications, with evaluation criteria and common mistakes.",
+      "answer": "One small, reproducible project with honest limitations is stronger evidence than several unexplained backtests. Make it easy for another person to understand the question, rerun the work and challenge the result.",
+      "sections": [
+        {
+          "title": "Project 1: a time-series research study",
+          "body": "<p><strong>Question:</strong> does a simple signal add useful information beyond a baseline? Use a dataset you have permission to analyse and share. Start with one market and a clearly defined prediction horizon.</p><ol><li>Define the timestamp at which each input becomes available.</li><li>Split training, validation and test periods chronologically.</li><li>Fit a simple baseline before a more complex model.</li><li>Measure results after plausible costs and turnover assumptions.</li><li>Check stability across periods and report negative results.</li></ol><p><strong>Deliver:</strong> a short research note, reproducible code, environment instructions and a table of results. Explain how look-ahead bias or repeated testing could change your conclusion. A held-out period loses its value if you repeatedly tune against it.</p>"
+        },
+        {
+          "title": "Project 2: a market-making simulation",
+          "body": "<p><strong>Question:</strong> how should quoting respond to inventory and changing conditions? Build a deliberately simplified market in which quotes can receive fills. Track cash, positions and mark-to-market value separately.</p><ul><li>Compare fixed quotes with inventory-aware quotes.</li><li>Stress test trending prices, one-sided fills and larger costs.</li><li>Separate gains from the spread from gains or losses on inventory.</li><li>Explain how your fill model can make the simulation too optimistic.</li></ul><p><strong>Deliver:</strong> a scenario comparison, clear plots and a discussion of the assumptions. Describe the exercise as a simulation, not evidence that the strategy would earn money live.</p>"
+        },
+        {
+          "title": "Project 3: a tested pricing library",
+          "body": "<p><strong>Question:</strong> can you produce stable prices and sensitivities for a simple instrument? Implement an analytical reference where available and compare it with a numerical approach.</p><ul><li>Check limiting cases and sensible monotonic relationships.</li><li>Compare numerical estimates as the step size or simulation count changes.</li><li>State units and conventions.</li><li>Test invalid inputs and document error handling.</li></ul><p><strong>Deliver:</strong> a compact library with tests, examples and an explanation of numerical trade-offs. The useful interview discussion is often where accuracy or assumptions break down.</p>"
+        },
+        {
+          "title": "Project 4: a reliable research-data pipeline",
+          "body": "<p><strong>Question:</strong> can you turn messy inputs into a dataset another researcher can trust? Define a schema, load a small dataset, and test timestamps, duplicates, missing values and unexpected changes.</p><ul><li>Keep raw inputs separate from transformed data.</li><li>Make reruns deterministic and prevent duplicate writes.</li><li>Document timezone and adjustment conventions.</li><li>Add a failure report that makes bad inputs obvious.</li></ul><p><strong>Deliver:</strong> setup instructions, a small permitted sample, automated checks and a clear data dictionary. Avoid publishing commercial data you are not licensed to redistribute.</p>"
+        },
+        {
+          "title": "A review checklist for any project",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What a reviewer should find</th></tr></thead><tbody><tr><th scope=\"row\">Can I run it?</th><td>A README, dependency versions and a small reproducible example.</td></tr><tr><th scope=\"row\">What was known when?</th><td>A clear timeline for features, labels and decisions.</td></tr><tr><th scope=\"row\">What is the comparison?</th><td>A baseline and a consistent measurement method.</td></tr><tr><th scope=\"row\">What could go wrong?</th><td>Failure cases, sensitivity checks and data limitations.</td></tr><tr><th scope=\"row\">What did you personally do?</th><td>An explanation of your contribution, including any tools or AI assistance.</td></tr></tbody></table></div><p>Keep the written summary short enough to discuss. Be ready to reproduce an important calculation and explain a result you did not expect.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Do I need expensive market data?",
+          "No. Choose a question that can be studied with a small, legally usable dataset. Better data access does not compensate for weak research design."
+        ],
+        [
+          "Should I use machine learning?",
+          "Use it when the question and dataset justify it. Compare with a simple baseline, control leakage and explain why the extra complexity helps."
+        ],
+        [
+          "Can I use AI to help write the code?",
+          "Yes, but verify the output, keep sensitive data out of inappropriate tools and understand every important part. Explain your own contribution honestly."
+        ],
+        [
+          "What if the strategy loses money?",
+          "A negative finding can still demonstrate sound research. Explain the hypothesis, controls, result and what you learned instead of hiding unsuccessful experiments."
+        ]
+      ],
+      "sources": [
+        [
+          "Aness Hussein Ali: technical background",
+          "https://anesshusseinali.com/#expertise"
+        ],
+        [
+          "Two Sigma: research and engineering careers",
+          "https://www.twosigma.com/careers/"
+        ],
+        [
+          "Société Générale: quantitative analyst",
+          "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions/quantitative-analyst"
+        ]
+      ],
+      "related": [
+        "quant-trader-vs-researcher-vs-developer",
+        "finance-interview-preparation"
+      ],
+      "category": "Skills & projects",
+      "minutes": 4
+    },
+    {
+      "slug": "finance-interview-preparation",
+      "title": "Finance interview preparation: a plan by role",
+      "description": "Prepare for finance interviews with role-specific study priorities, a project walkthrough and a practical mock-interview routine.",
+      "answer": "Prepare for the role you applied to. Build a shared foundation in clear reasoning and your own experience, then practise the technical subjects the team actually uses.",
+      "sections": [
+        {
+          "title": "Match preparation to the role",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Target</th><th scope=\"col\">Prioritise</th><th scope=\"col\">Practise explaining</th></tr></thead><tbody><tr><th scope=\"row\">Trading</th><td>Probability, expected value, markets and risk.</td><td>A decision and how new information changes it.</td></tr><tr><th scope=\"row\">Quant research</th><td>Statistics, linear algebra, experiments and coding.</td><td>A hypothesis, evaluation and failure mode.</td></tr><tr><th scope=\"row\">Quant development</th><td>Algorithms, language fundamentals, testing and system design.</td><td>A bug, design trade-off or performance bottleneck.</td></tr><tr><th scope=\"row\">Investment research</th><td>Accounting, business drivers, valuation and industry structure.</td><td>An investment thesis and the evidence that could invalidate it.</td></tr><tr><th scope=\"row\">Risk / validation</th><td>Models, assumptions, exposures and stress testing.</td><td>A model limitation and an independent check.</td></tr></tbody></table></div>"
+        },
+        {
+          "title": "Prepare a five-minute project walkthrough",
+          "body": "<ol><li><strong>Problem:</strong> what question were you trying to answer?</li><li><strong>Method:</strong> why did you choose this approach?</li><li><strong>Evidence:</strong> what did the results show relative to a baseline?</li><li><strong>Limitations:</strong> what would stop the result from generalising?</li><li><strong>Next step:</strong> what would you test or improve with more time?</li></ol><p>Practise this without slides first. If you cannot explain the core result in plain language, simplify the project summary. Then practise going deeper when someone asks about code, data timing or assumptions.</p>"
+        },
+        {
+          "title": "A two-week practice routine",
+          "body": "<p>Alternate study with speaking. In the first week, identify gaps using a mock interview and revise the fundamentals that caused difficulty. Practise short problems and explain your reasoning aloud. In the second week, work through mixed questions under realistic time limits and repeat the project walkthrough with interruptions.</p><p>Keep an error log with three columns: the mistake, the underlying concept, and one exercise that would reveal the same gap again. Review the concept rather than memorising a single solution.</p>"
+        },
+        {
+          "title": "Original practice prompts",
+          "body": "<ul><li>A model performs well on training data and poorly on later data. How would you investigate?</li><li>Your simulated strategy becomes unprofitable when turnover costs double. What would you measure next?</li><li>A price feed produces duplicate and out-of-order records. How should a research pipeline handle them?</li><li>You receive new evidence against your market view. How do you decide whether to reduce risk or change the thesis?</li></ul><p>These are general practice prompts, not claims about questions used by a particular employer. An interviewer can assess the assumptions and structure of your answer even when the final result is incomplete.</p>"
+        },
+        {
+          "title": "Ask questions that reveal the work",
+          "body": "<p>Ask about the first projects, review process, training and the balance between research and production work. Clarify which team the role belongs to and what success looks like. Avoid assuming that a famous firm gives every employee the same experience.</p><p>Use the employer’s official preparation material where available. Respect any assessment rules about external help or AI use.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Should I memorise brainteasers?",
+          "Learn the underlying probability and reasoning instead. Memorising a result without understanding the assumptions is fragile when the question changes."
+        ],
+        [
+          "What should I do when I get stuck?",
+          "State what you know, try a simpler case, explain an assumption and respond to hints. Keep your reasoning visible rather than guessing silently."
+        ],
+        [
+          "Do I need a stock pitch for every finance interview?",
+          "No. It can be relevant for investment research and some markets roles, while engineering or quantitative interviews may focus on different evidence. Follow the role and employer guidance."
+        ]
+      ],
+      "sources": [
+        [
+          "Jane Street: overview and preparation links",
+          "https://www.janestreet.com/join-jane-street/overview/"
+        ],
+        [
+          "D. E. Shaw: interviewing and career paths",
+          "https://www.deshaw.com/careers"
+        ],
+        [
+          "Hudson River Trading: careers",
+          "https://www.hudsonrivertrading.com/careers/"
+        ]
+      ],
+      "related": [
+        "quant-finance-projects",
+        "finance-cv"
+      ],
+      "category": "Interview preparation",
+      "minutes": 3
+    },
+    {
+      "slug": "finance-salaries",
+      "title": "Finance & trading salaries: London, New York, Paris and Dubai",
+      "description": "Compare finance compensation carefully: sourced London and New York examples, plus a practical framework for Paris and Dubai offers.",
+      "answer": "Compare the same role, level and type of firm. Base salary, guaranteed first-year payments, discretionary bonus and deferred awards are different parts of an offer; a headline total can hide those differences.",
+      "sections": [
+        {
+          "title": "Published examples and the limits of comparison",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">City / example</th><th scope=\"col\">Annual base</th><th scope=\"col\">Variable pay / scope</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><th scope=\"row\">London: bank desk quant / strats, analyst</th><td>£80,000–£105,000</td><td>Guide reports £110,000–£170,000 total compensation. External-hire benchmark, not a guaranteed graduate offer.</td><td><a href=\"https://www.barclaysimpson.com/salary-guides/2026-quant-trading-analytics-and-research/\">Barclay Simpson · 2026</a></td></tr><tr><th scope=\"row\">New York: Jane Street quantitative trader</th><td>$300,000</td><td>Employer posting also describes a discretionary annual bonus. One specific role, not a market average.</td><td><a href=\"https://www.janestreet.com/join-jane-street/position/8573523002/\">Official employer posting</a></td></tr><tr><th scope=\"row\">Paris: compare the same role and level</th><td>No comparable range established here</td><td>Use a France-specific source and distinguish fixed pay, bonus and benefits. Do not convert a London range into euros.</td><td><a href=\"https://www.robertwalters.fr/eclairages/news/blog/etude-remuneration-2026-finance.html\">Robert Walters · France 2026</a></td></tr><tr><th scope=\"row\">Dubai: compare the full package</th><td>No comparable range established here</td><td>Confirm AED, monthly versus annual pay, basic salary and any included allowances.</td><td><a href=\"https://www.hays.ae/salary-guide/overview\">Hays · GCC 2026</a></td></tr></tbody></table></div><p>These examples deliberately use different roles and are not a like-for-like ranking of cities. Paris and Dubai source pages did not establish a directly comparable quant or trader range for this guide, so no estimate has been substituted.</p>"
+        },
+        {
+          "title": "Understand the components",
+          "body": "<ul><li><strong>Base salary:</strong> recurring contractual pay, expressed in the stated currency and period.</li><li><strong>Guaranteed payments:</strong> a signing or first-year amount may have repayment conditions.</li><li><strong>Discretionary bonus:</strong> may depend on individual, desk or firm outcomes; it is not fixed salary.</li><li><strong>Deferred awards:</strong> value and access can depend on vesting, retention and other terms.</li><li><strong>Benefits and allowances:</strong> check whether items are additional or already included in a quoted package.</li></ul><p>Ask the employer for a written breakdown. A recruiter’s range, an advertised role and a survey average describe different evidence. Keep those categories separate when comparing offers.</p>"
+        },
+        {
+          "title": "London: compare desk, level and employer type",
+          "body": "<p>Separate bank markets roles, investment managers and market makers. The same title can cover different responsibilities. Ask whether a quoted figure is base or total compensation and whether the bonus is guaranteed, expected or historical.</p><p>Use recruiter guides as a starting point for questions, then compare actual offers and recent postings for the same level. Do not assume an external-hire range is the pay scale for all existing employees.</p>"
+        },
+        {
+          "title": "New York: read the posted range in context",
+          "body": "<p>Public employer postings can provide a concrete base-salary figure. Check the exact role, location, experience requirements and what the posting says about other compensation. A top-paying example should not become a claim about what all finance graduates earn.</p><p>When comparing packages, separate recurring pay from a one-time signing amount and ask how any deferred component works.</p>"
+        },
+        {
+          "title": "Paris: compare annual fixed pay and the wider package",
+          "body": "<p>Record the annual fixed amount, bonus terms, benefits and the number of contractual payments. Compare roles using French titles as well as English ones, because the naming can differ. A corporate finance salary study is not automatically a benchmark for a quantitative trading desk.</p><p>If the published source does not cover your role, use it as context and ask for a role-specific range. Keep internship remuneration separate from permanent employment compensation.</p>"
+        },
+        {
+          "title": "Dubai: check the package, period and currency",
+          "body": "<p>Ask whether the number is a monthly or annual AED amount. Record basic salary, allowances and variable compensation separately where the offer distinguishes them. Confirm the employing entity and actual office rather than treating all UAE opportunities as Dubai roles.</p><p>For cross-border comparisons, build a personal budget using your circumstances and get qualified advice where tax or immigration affects the decision. This guide does not calculate take-home pay.</p>"
+        },
+        {
+          "title": "A simple offer-comparison worksheet",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">Record</th><th scope=\"col\">Why it matters</th></tr></thead><tbody><tr><th scope=\"row\">Role, level, office and employer entity</th><td>Makes the comparison specific.</td></tr><tr><th scope=\"row\">Currency and pay period</th><td>Prevents monthly and annual amounts being mixed.</td></tr><tr><th scope=\"row\">Recurring base and guaranteed payments</th><td>Shows the dependable contractual amounts.</td></tr><tr><th scope=\"row\">Discretionary and deferred components</th><td>Separates uncertainty and timing from headline compensation.</td></tr><tr><th scope=\"row\">Living costs and personal circumstances</th><td>Explains why a larger gross amount may not produce the same outcome.</td></tr></tbody></table></div>"
+        }
+      ],
+      "faqs": [
+        [
+          "What is the average trader salary?",
+          "One average combines very different jobs, firms and levels. Start with the specific type of trading, city, seniority and whether the source reports base salary or total compensation."
+        ],
+        [
+          "Are the London and New York examples directly comparable?",
+          "No. They describe different roles and sources. They illustrate how to read compensation evidence, not a city pay ranking."
+        ],
+        [
+          "Why are there no Paris and Dubai trader estimates?",
+          "The sources reviewed did not establish directly comparable role-level ranges. Publishing an invented figure would make an offer comparison less useful. The guide links to relevant local sources and explains what to ask."
+        ],
+        [
+          "Is a discretionary bonus guaranteed?",
+          "No. Read the written offer and relevant terms. Historical or expected bonuses are different from a contractual guarantee."
+        ]
+      ],
+      "sources": [
+        [
+          "Barclay Simpson: quant compensation guide",
+          "https://www.barclaysimpson.com/salary-guides/2026-quant-trading-analytics-and-research/"
+        ],
+        [
+          "Jane Street: New York quantitative trader",
+          "https://www.janestreet.com/join-jane-street/position/8573523002/"
+        ],
+        [
+          "Robert Walters: France finance outlook",
+          "https://www.robertwalters.fr/eclairages/news/blog/etude-remuneration-2026-finance.html"
+        ],
+        [
+          "Hays: GCC salary guide",
+          "https://www.hays.ae/salary-guide/overview"
+        ]
+      ],
+      "related": [
+        "finance-career-paths",
+        "how-to-get-into-trading"
+      ],
+      "category": "Salaries",
+      "minutes": 5
+    },
+    {
+      "slug": "master-financial-engineering-worth-it",
+      "title": "Is a Master of Financial Engineering worth it? A decision framework",
+      "description": "Evaluate an MFE using target roles, curriculum, employment outcomes, total cost and alternatives before committing.",
+      "answer": "An MFE is worth considering when it closes a specific skills or recruiting gap at a cost you can support. Evaluate the programme against the roles you want, rather than assuming the degree title guarantees a quant job.",
+      "sections": [
+        {
+          "title": "Start with the gap you need to close",
+          "body": "<p>Write down the target role and what currently prevents you from being a credible applicant. It might be mathematical depth, programming, access to a recruiting market or evidence of applied work. A degree can address some of these gaps, but it is not the only way to address all of them.</p><p>My background includes a Berkeley Haas MFE awarded in 2014. That is context for this guide, not evidence that today’s admissions, programme experience or outcomes match those of my cohort. Use the programme’s current official information.</p>"
+        },
+        {
+          "title": "Read the curriculum against actual job descriptions",
+          "body": "<p>For a pricing role, inspect the depth in derivatives, numerical methods and mathematical finance. For research, look at statistics, data work and experimental practice. For development, look at software engineering and the amount of substantial coding.</p><p>Ask how much work is individual, how projects are assessed and whether you leave with shareable evidence. A list of advanced course names does not show how deeply you will use the material.</p>"
+        },
+        {
+          "title": "Interrogate employment outcomes",
+          "body": "<ul><li>Which graduating cohort does the report cover?</li><li>What is the denominator: all graduates, job seekers or respondents?</li><li>What share found work, by what date?</li><li>Which roles and locations appear, rather than just employer logos?</li><li>Are salary figures base, bonus or total compensation?</li><li>Do visa status and prior experience affect the outcome you are comparing with?</li></ul><p>A strong average may describe people whose backgrounds are very different from yours. Ask the careers team how candidates with a comparable starting point have used the programme.</p>"
+        },
+        {
+          "title": "Count the full cost",
+          "body": "<p>Include tuition, fees, living costs, relocation and income you would forgo. Consider how you would manage a slower job search or a role that pays less than the published average. Use current programme figures, not an old online estimate.</p><p>Compare at least one alternative: applying directly while building projects, targeted prerequisite study, another technical master’s, or a role that develops relevant experience. The most expensive route is not automatically the most effective.</p>"
+        },
+        {
+          "title": "A decision you can explain",
+          "body": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\">A stronger case for enrolling</th><th scope=\"col\">A reason to investigate further</th></tr></thead><tbody><tr><th scope=\"row\">A clear target and a specific gap the programme addresses.</th><td>“I want to work in finance” without a role in mind.</td></tr><tr><th scope=\"row\">Curriculum and projects that fit the target work.</th><td>Choosing mostly from a ranking or employer logo list.</td></tr><tr><th scope=\"row\">A workable budget under more than one outcome.</th><td>Depending on a top-end salary immediately after graduation.</td></tr><tr><th scope=\"row\">Current, relevant employment evidence.</th><td>Using an old cohort average as a personal forecast.</td></tr></tbody></table></div><p>Visit the <a href=\"https://mfe.haas.berkeley.edu/\">official Berkeley Haas MFE site</a> for current programme details. This guide is a framework, not an admissions or employment promise.</p>"
+        }
+      ],
+      "faqs": [
+        [
+          "Is an MFE required to become a quant?",
+          "No single qualification is required for every quantitative role. Some employers recruit undergraduate STEM candidates; some roles require or prefer advanced degrees. Work backwards from the positions you want."
+        ],
+        [
+          "Should I do an MFE or a PhD?",
+          "Compare the work and time commitment. A research doctorate and a professional master’s serve different purposes. Use actual target-role requirements and your interest in sustained research to guide the decision."
+        ],
+        [
+          "Does the degree guarantee a job?",
+          "No. Outcomes depend on preparation, recruiting conditions, eligibility, experience and individual performance. Read the programme’s current employment report carefully."
+        ]
+      ],
+      "sources": [
+        [
+          "Berkeley Haas: Master of Financial Engineering",
+          "https://mfe.haas.berkeley.edu/"
+        ],
+        [
+          "Aness Hussein Ali: education and background",
+          "https://anesshusseinali.com/#background"
+        ]
+      ],
+      "related": [
+        "quant-trader-vs-researcher-vs-developer",
+        "quant-finance-projects"
+      ],
+      "category": "Education",
+      "minutes": 4
+    }
+  ],
+  "cities": [
+    {
+      "slug": "london",
+      "name": "London",
+      "region": "United Kingdom",
+      "teaser": "Markets, quantitative finance and global investment teams.",
+      "description": "Explore finance careers in London: trading and quant roles, employers to research, application routes and salary context.",
+      "answer": "Choose between bank markets teams, investment managers and trading firms before you prepare. Their graduate routes, technical requirements and day-to-day work can be quite different.",
+      "sections": [
+        {
+          "title": "Choose the work you want to do",
+          "body": "<p>Use three employer groups to organise the search. Banks offer markets, risk, structuring and technology paths. Investment managers include research, portfolio and engineering teams. Market makers combine trading, research and software in ways that vary by firm.</p><p>If you enjoy mathematical modelling, compare desk quant and validation roles as well as research. If you prefer building reliable systems, include quant development and trading technology. Read the team description rather than applying only to jobs with “trader” in the title.</p>"
+        },
+        {
+          "title": "Student and graduate applications",
+          "body": "<p>Start with the official programme page and the live role description. Record the application window, graduation dates, office, assessment format and eligibility. Check openings regularly rather than assuming every employer follows the same calendar.</p><p>An internship and a full-time graduate role may have different conditions. If a programme is not available to you, investigate an adjacent role or experienced application route that matches your actual skills.</p>"
+        },
+        {
+          "title": "Build a London application shortlist",
+          "body": "<ol><li>Choose two role families, such as quant research and desk quant.</li><li>Read several bank and investment-firm postings to identify the differences.</li><li>Save official role links and check the London location.</li><li>Create one CV version per role family using the same truthful history.</li><li>Prepare a project walkthrough and a short explanation of why this team interests you.</li></ol>"
+        },
+        {
+          "title": "What to prepare",
+          "body": "<p>For a bank desk, understand the product and how the team uses models or manages exposure. For quantitative research, explain data timing, baselines and model evaluation. For development, be ready to discuss correctness, debugging and performance.</p><p>Jane Street’s London trader description is a useful example of an employer spelling out its own expectations. Use it to understand that role; do not assume every London firm assesses the same skills.</p>"
+        }
+      ],
+      "salary": "<p>For one published reference, Barclay Simpson’s 2026 guide places London sell-side desk quant / strats analysts at £80,000–£105,000 base. The guide covers external moves, not a universal graduate pay scale. Separate base, bonus and any deferred awards when comparing offers.</p>",
+      "faqs": [
+        [
+          "Which firms should I apply to in London?",
+          "Start with employers whose actual London roles fit your skills and level. The directory groups banks, investment managers and trading firms and links to their official sites."
+        ],
+        [
+          "Can I apply without previous finance experience?",
+          "Some roles welcome candidates from technical or other backgrounds. Requirements differ; match your evidence to the posting and check eligibility."
+        ],
+        [
+          "When do London finance applications open?",
+          "Dates vary by employer, programme and intake. Check official careers pages regularly and record deadlines for the exact programme."
+        ],
+        [
+          "Do I need permission to work in the UK?",
+          "Check the current requirements for your circumstances and the employer’s sponsorship policy using official sources. This guide does not determine eligibility."
+        ]
+      ],
+      "sources": [
+        [
+          "Jane Street: London trader role",
+          "https://www.janestreet.com/join-jane-street/position/8576270002/"
+        ],
+        [
+          "Goldman Sachs careers",
+          "https://www.goldmansachs.com/careers"
+        ],
+        [
+          "UK Government: work in the UK",
+          "https://www.gov.uk/browse/visas-immigration/work-visas"
+        ],
+        [
+          "Barclay Simpson salary guide",
+          "https://www.barclaysimpson.com/salary-guides/2026-quant-trading-analytics-and-research/"
+        ]
+      ]
+    },
+    {
+      "slug": "new-york",
+      "name": "New York",
+      "region": "United States",
+      "teaser": "Research, trading and engineering across Wall Street.",
+      "description": "Explore finance careers in New York: institutional trading, quantitative research, engineering, employers and compensation evidence.",
+      "answer": "Read the role and its eligibility first. New York applications can include very specific graduation, experience and work-authorisation requirements; a strong global employer name is not enough to establish fit.",
+      "sections": [
+        {
+          "title": "Look beyond a single Wall Street job title",
+          "body": "<p>Compare institutional markets teams, quantitative investment managers and electronic trading firms. Within each, separate the research problem from the software and trading responsibilities. Also consider risk and data roles when those tasks match your background.</p><p>A useful shortlist contains specific teams and roles. “Research at an investment manager” is more actionable than “a finance job in New York.”</p>"
+        },
+        {
+          "title": "Read the posting before choosing the route",
+          "body": "<p>Student, internship and experienced-hire roles may have different selection processes. Check required graduation timing, office location and stated skills. If a role lists multiple locations, confirm whether New York is available for the team you are applying to.</p><p>Some official New York postings state a base-salary amount or range. Treat it as evidence about that posting, not a promise about another role or a figure for every graduate.</p>"
+        },
+        {
+          "title": "Prepare a research or engineering story",
+          "body": "<p>For research, choose one experiment you can explain from raw data through evaluation. Describe what was known when, how you chose the baseline and why the result could fail. For engineering, discuss an actual design decision and the tests that establish correctness.</p><p>For trading, practise making and revising a decision with incomplete information. Be clear about the role of risk, liquidity and costs. The <a href=\"/careers/how-to-get-into-trading/\">trading guide</a> separates the main employer types.</p>"
+        },
+        {
+          "title": "An application checklist for this market",
+          "body": "<ul><li>Check the exact location and programme category.</li><li>Keep the role URL and a copy of its requirements for your own reference.</li><li>Record any stated base salary separately from other compensation.</li><li>Check work-authorisation and sponsorship requirements before assuming eligibility.</li><li>Prepare a specific reason for the team and a concrete example of relevant work.</li></ul><p>For immigration questions, use official guidance and qualified advice relevant to your circumstances. Employer willingness to consider an applicant is not itself a determination of immigration status.</p>"
+        }
+      ],
+      "salary": "<p>Jane Street’s New York quantitative trader posting lists a $300,000 annual base salary plus a discretionary bonus. This is a specific employer and role, not a New York average or a typical offer for every applicant.</p>",
+      "faqs": [
+        [
+          "Is every New York finance role highly quantitative?",
+          "No. Investment banking, research, risk, wealth management and operations involve different combinations of technical and interpersonal skills. Read the responsibilities."
+        ],
+        [
+          "Can international candidates apply?",
+          "Check each role’s requirements and sponsorship information. Eligibility depends on the employer and your circumstances; this guide cannot establish it."
+        ],
+        [
+          "Can I use a New York salary posting to negotiate elsewhere?",
+          "It can provide context, but differences in role, level, employer and location make direct comparison unreliable."
+        ],
+        [
+          "Where should I find current openings?",
+          "Use official employer sites linked in the directory. This page is a career guide and employer research list, not a live vacancy feed."
+        ]
+      ],
+      "sources": [
+        [
+          "Jane Street: New York quantitative trader",
+          "https://www.janestreet.com/join-jane-street/position/8573523002/"
+        ],
+        [
+          "Hudson River Trading careers",
+          "https://www.hudsonrivertrading.com/careers/"
+        ],
+        [
+          "Two Sigma careers",
+          "https://www.twosigma.com/careers/"
+        ],
+        [
+          "USCIS: working in the United States",
+          "https://www.uscis.gov/working-in-the-united-states"
+        ]
+      ]
+    },
+    {
+      "slug": "paris",
+      "name": "Paris",
+      "region": "France",
+      "teaser": "Pricing, derivatives, systematic research and engineering.",
+      "description": "Explore finance careers in Paris: quant and markets roles, stages, employer research, French search terms and salary comparisons.",
+      "answer": "Use French and English job titles, and distinguish a stage, alternance, graduate programme and permanent role. Those routes have different requirements even when the work sits in the same markets team.",
+      "sections": [
+        {
+          "title": "Search the language of the role",
+          "body": "<p>Useful terms include analyste quantitatif, ingénieur financier, validation de modèles, assistant trader, développeur quantitatif and global markets. Treat them as search starting points; the description determines the actual work.</p><p>Look at pricing, structuring, model validation, risk and systematic research alongside trading. A modelling role close to a desk and a research role at an investment manager may use different methods and have different hiring criteria.</p>"
+        },
+        {
+          "title": "Understand the application format",
+          "body": "<p>A stage is an internship; alternance combines study and work under its own arrangements. Confirm the required student status, school documentation, start date and duration with the employer and institution. Do not treat a V.I.E, internship and permanent role as interchangeable.</p><p>Société Générale’s internship and graduate pages show why it is useful to search by programme as well as by job title. Read the exact conditions for each opportunity.</p>"
+        },
+        {
+          "title": "Build evidence for Paris quant and markets teams",
+          "body": "<p>For pricing or validation, a small numerical project can show that you understand assumptions, convergence and independent checks. For research, emphasise data discipline and out-of-sample evaluation. For development, demonstrate code quality and reliability.</p><p>Prepare to discuss your work in the language the role requires. Use French or English according to the posting, and state your actual proficiency rather than assuming every technical team works the same way.</p>"
+        },
+        {
+          "title": "A focused Paris search routine",
+          "body": "<ol><li>Search a combination of French and English role terms.</li><li>Check both Paris and nearby office locations such as La Défense in the posting.</li><li>Separate internships, work-study arrangements and permanent roles in your tracker.</li><li>Record academic requirements, start date, duration and required languages.</li><li>Match one piece of evidence to the team’s actual modelling, data or software work.</li></ol>"
+        }
+      ],
+      "salary": "<p>Compare annual fixed pay and variable compensation separately, and keep internship remuneration distinct from permanent salaries. The France-specific source linked below provides context, but does not establish a comparable Paris quant or trader range for this guide.</p>",
+      "faqs": [
+        [
+          "Do I need French for a finance job in Paris?",
+          "Language requirements vary by employer and team. Some international technical roles use English; others require French. Use the exact posting as the reference."
+        ],
+        [
+          "What is the difference between a stage and alternance?",
+          "A stage is an internship. Alternance combines study and employment under a specific arrangement. Eligibility, documentation and contract terms differ; confirm them with the employer and school."
+        ],
+        [
+          "Should I search only for “trader”?",
+          "No. Relevant titles may include assistant trader, analyste quantitatif, pricing, structuring, validation and quant development. Search by the work you want to do."
+        ],
+        [
+          "Does Paris include La Défense in this guide?",
+          "The employer research is for the wider Paris employment market. Confirm the actual office address and commuting requirements on each posting."
+        ]
+      ],
+      "sources": [
+        [
+          "Société Générale: internships and trainee programmes",
+          "https://careers.societegenerale.com/en/internships-trainee-programs"
+        ],
+        [
+          "Société Générale: quantitative analyst",
+          "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions/quantitative-analyst"
+        ],
+        [
+          "BNP Paribas careers",
+          "https://group.bnpparibas/en/careers"
+        ],
+        [
+          "Robert Walters: France finance outlook",
+          "https://www.robertwalters.fr/eclairages/news/blog/etude-remuneration-2026-finance.html"
+        ],
+        [
+          "France-Visas: official visa guidance",
+          "https://france-visas.gouv.fr/en/"
+        ]
+      ]
+    },
+    {
+      "slug": "dubai",
+      "name": "Dubai",
+      "region": "United Arab Emirates",
+      "teaser": "Banking, investment teams and an international finance hub.",
+      "description": "Explore finance careers in Dubai: banks and investment firms, role targeting, local application checks and compensation packages.",
+      "answer": "Confirm the actual office and business before applying. A Dubai banking, wealth or risk role can be very different from a systematic research position, and a UAE vacancy may be located outside Dubai.",
+      "sections": [
+        {
+          "title": "Choose a business before a city headline",
+          "body": "<p>Organise your research into banks, investment managers and specialist firms. Then identify the function: markets, corporate banking, wealth, risk, data, software or investment research. This prevents a broad “Dubai finance jobs” search from turning into unrelated applications.</p><p>Emirates NBD and Mashreq provide official banking career channels. Qube Research & Technologies provides an investment-management route and identifies a DIFC-regulated entity on its website. Office presence alone does not establish which roles are available.</p>"
+        },
+        {
+          "title": "Check the role’s actual location and eligibility",
+          "body": "<p>Record whether the vacancy is in Dubai or another UAE location. Read any nationality, experience or programme-specific conditions, and check the employer’s process for work permission and relocation. Do not assume that every national graduate programme is open to every applicant.</p><p>Use official UAE guidance for immigration questions. A recruiter’s statement and an employer’s job advertisement should not be treated as a legal determination of your status.</p>"
+        },
+        {
+          "title": "Prepare a focused approach",
+          "body": "<p>For a bank role, learn the business line and the client problem it serves. For an investment team, understand the research or portfolio responsibilities. For a technical role, show your coding, data or modelling contribution through a project or work example.</p><p>An experienced applicant should make relevant product, client or technical knowledge clear. An early-career applicant should check that the route genuinely accepts their level before targeting roles that ask for several years of experience.</p>"
+        },
+        {
+          "title": "Questions to resolve before accepting an offer",
+          "body": "<ul><li>Which entity employs me, and where is the role based?</li><li>Is the pay quoted monthly or annually, and in what currency?</li><li>Which amounts are basic salary, allowances and discretionary compensation?</li><li>What are the role’s training, review and progression arrangements?</li><li>What relocation and work-permission steps apply to this particular offer?</li></ul><p>Compare the full terms and your own budget. Avoid treating a social-media lifestyle example or an unverified pay claim as evidence for the job you are considering.</p>"
+        }
+      ],
+      "salary": "<p>Ask for a breakdown in AED and confirm whether amounts are monthly or annual. Separate basic salary, allowances and variable pay where the offer distinguishes them. Hays publishes a GCC guide, but its landing page alone does not establish a Dubai quant or trader salary range.</p>",
+      "faqs": [
+        [
+          "Are Dubai and Abu Dhabi the same job market?",
+          "They are different locations. An employer may have opportunities in either or both. Check the office stated on the vacancy instead of treating every UAE role as Dubai."
+        ],
+        [
+          "Can a graduate get a finance job in Dubai?",
+          "Look for routes that explicitly accept your education, experience and eligibility. Some programmes have specific conditions; experienced vacancies are not automatically graduate opportunities."
+        ],
+        [
+          "Are all Dubai finance salaries tax-free for everyone?",
+          "Do not assume that a location determines your personal tax outcome. Residence, other jurisdictions and individual circumstances can matter. Seek qualified advice for your situation."
+        ],
+        [
+          "Is a DIFC company listing a job opening?",
+          "No. Registration or office presence identifies an organisation, not an active vacancy. Check the official employer careers page for the actual role."
+        ]
+      ],
+      "sources": [
+        [
+          "Emirates NBD careers",
+          "https://www.emiratesnbd.com/en/careers"
+        ],
+        [
+          "Mashreq careers",
+          "https://www.mashreq.com/en/uae/about-us/careers/"
+        ],
+        [
+          "QRT careers and regulatory information",
+          "https://www.qube-rt.com/careers/"
+        ],
+        [
+          "Hays GCC salary guide",
+          "https://www.hays.ae/salary-guide/overview"
+        ],
+        [
+          "UAE Government: jobs and employment",
+          "https://u.ae/en/information-and-services/jobs"
+        ]
+      ]
+    }
+  ],
+  "firms": [
+    {
+      "id": "aqr",
+      "name": "AQR Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Research",
+        "Global trading",
+        "Engineering"
+      ],
+      "url": "https://www.aqr.com/our-firm/careers",
+      "note": "Follow the official career page to current opportunities, including university routes where listed.",
+      "cities": [],
+      "evidence": "https://www.aqr.com/our-firm/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 10
+      }
+    },
+    {
+      "id": "balyasny",
+      "name": "Balyasny Asset Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Data",
+        "Technology"
+      ],
+      "url": "https://www.bamfunds.com/careers",
+      "note": "Explore investing and infrastructure roles, including the early-career routes described by the firm.",
+      "cities": [],
+      "evidence": "https://www.bamfunds.com/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 6
+      }
+    },
+    {
+      "id": "bank-of-america",
+      "name": "Bank of America",
+      "type": "Bank",
+      "cities": [
+        "london",
+        "new-york",
+        "paris"
+      ],
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Quantitative analytics"
+      ],
+      "url": "https://careers.bankofamerica.com/en-us",
+      "evidence": "https://careers.bankofamerica.com/en-us/job-search",
+      "note": "Compare student programmes and experienced openings by team and location.",
+      "collections": [
+        "us-banks"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 3
+      }
+    },
+    {
+      "id": "barclays",
+      "name": "Barclays",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Risk"
+      ],
+      "url": "https://search.jobs.barclays/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://search.jobs.barclays/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 5
+      }
+    },
+    {
+      "id": "bnp-paribas",
+      "name": "BNP Paribas",
+      "type": "Bank",
+      "cities": [
+        "london",
+        "new-york",
+        "paris",
+        "dubai"
+      ],
+      "roles": [
+        "Global markets",
+        "Risk",
+        "Technology"
+      ],
+      "url": "https://group.bnpparibas/en/careers",
+      "evidence": "https://group.bnpparibas/en/group/bnp-paribas-worldwide",
+      "note": "Explore local and global career channels. Business and programme availability vary by location.",
+      "collections": [
+        "us-banks"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 9
+      }
+    },
+    {
+      "id": "brevan-howard",
+      "name": "Brevan Howard",
+      "type": "Hedge fund",
+      "roles": [
+        "Macro investing",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://careers.brevanhoward.com/gb/en/home",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://careers.brevanhoward.com/gb/en/home",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 11
+      }
+    },
+    {
+      "id": "bridgewater",
+      "name": "Bridgewater Associates",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Macro research",
+        "Technology"
+      ],
+      "url": "https://www.bridgewater.com/careers",
+      "note": "Explore investment and technical paths. Check the actual office rather than assuming New York City.",
+      "cities": [],
+      "evidence": "https://www.bridgewater.com/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 4
+      }
+    },
+    {
+      "id": "capula",
+      "name": "Capula Investment Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.capulaglobal.com/working-at-capula/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.capulaglobal.com/working-at-capula/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 13
+      }
+    },
+    {
+      "id": "citadel",
+      "name": "Citadel",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Quant research",
+        "Engineering"
+      ],
+      "url": "https://www.citadel.com/careers/",
+      "note": "The investment-management business. Citadel Securities has a separate careers site and business model.",
+      "cities": [],
+      "evidence": "https://www.citadel.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 0
+      }
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Risk"
+      ],
+      "url": "https://jobs.citi.com/",
+      "note": "Explore both early-career programmes and experienced roles in the relevant business.",
+      "cities": [],
+      "evidence": "https://jobs.citi.com/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 4
+      }
+    },
+    {
+      "id": "de-shaw",
+      "name": "D. E. Shaw group",
+      "type": "Hedge fund",
+      "cities": [
+        "london",
+        "new-york"
+      ],
+      "roles": [
+        "Research",
+        "Technology",
+        "Investment analysis"
+      ],
+      "url": "https://www.deshaw.com/careers",
+      "evidence": "https://www.deshaw.com/contact",
+      "note": "Explore the career path and actual role requirements rather than relying on the firm name.",
+      "collections": [
+        "hedge-funds"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 2
+      }
+    },
+    {
+      "id": "deutsche-bank",
+      "name": "Deutsche Bank",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Technology"
+      ],
+      "url": "https://careers.db.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.db.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 6
+      }
+    },
+    {
+      "id": "evercore",
+      "name": "Evercore",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Equities research",
+        "Sales & trading"
+      ],
+      "url": "https://www.evercore.com/careers/",
+      "note": "Explore advisory and equities roles through the official student and professional channels.",
+      "cities": [],
+      "evidence": "https://www.evercore.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 14
+      }
+    },
+    {
+      "id": "exoduspoint",
+      "name": "ExodusPoint Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://www.exoduspoint.com/#careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.exoduspoint.com/#careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 18
+      }
+    },
+    {
+      "id": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "type": "Bank",
+      "cities": [
+        "london",
+        "new-york",
+        "paris",
+        "dubai"
+      ],
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Asset management"
+      ],
+      "url": "https://www.goldmansachs.com/careers",
+      "evidence": "https://www.goldmansachs.com/our-firm/locations",
+      "note": "Search Global Banking & Markets or Asset & Wealth Management according to the work you want.",
+      "collections": [
+        "investment-managers",
+        "us-banks"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "collection_names": {
+        "investment-managers": "Goldman Sachs Asset & Wealth Management"
+      },
+      "collection_roles": {
+        "investment-managers": [
+          "Investment research",
+          "Portfolio management",
+          "Investment analytics"
+        ]
+      },
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 0
+      }
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Corporate banking",
+        "Risk"
+      ],
+      "url": "https://www.hsbc.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.hsbc.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 8
+      }
+    },
+    {
+      "id": "jefferies",
+      "name": "Jefferies",
+      "type": "Bank",
+      "roles": [
+        "Investment banking",
+        "Equities",
+        "Fixed income"
+      ],
+      "url": "https://www.jefferies.com/careers/",
+      "note": "Compare markets and advisory paths, then select the appropriate application route.",
+      "cities": [],
+      "evidence": "https://www.jefferies.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 12
+      }
+    },
+    {
+      "id": "jpmorgan",
+      "name": "JPMorganChase",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Asset management"
+      ],
+      "url": "https://www.jpmorganchase.com/careers",
+      "note": "Use the business and location filters to distinguish markets, banking and investment roles.",
+      "cities": [],
+      "evidence": "https://www.jpmorganchase.com/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers",
+        "us-banks"
+      ],
+      "collection_names": {
+        "investment-managers": "J.P. Morgan Asset Management"
+      },
+      "collection_roles": {
+        "investment-managers": [
+          "Investment research",
+          "Portfolio management",
+          "Investment analytics"
+        ]
+      },
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 1
+      }
+    },
+    {
+      "id": "lazard",
+      "name": "Lazard",
+      "type": "Advisory firm",
+      "roles": [
+        "Financial advisory",
+        "Asset management",
+        "Research"
+      ],
+      "url": "https://www.lazard.com/careers/",
+      "note": "Choose between advisory and investment-management work before targeting a team.",
+      "cities": [],
+      "evidence": "https://www.lazard.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 13
+      }
+    },
+    {
+      "id": "man-group",
+      "name": "Man Group",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic investing",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://www.man.com/careers",
+      "note": "A global investment manager with hedge-fund strategies; follow the official portal for US and other office options.",
+      "cities": [],
+      "evidence": "https://www.man.com/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 9
+      }
+    },
+    {
+      "id": "marshall-wace",
+      "name": "Marshall Wace",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Quantitative research",
+        "Technology"
+      ],
+      "url": "https://www.mwam.com/join-us/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.mwam.com/join-us/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 12
+      }
+    },
+    {
+      "id": "millennium",
+      "name": "Millennium Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Quant research",
+        "Technology"
+      ],
+      "url": "https://www.mlp.com/careers/",
+      "note": "Compare investment-team roles with technology and core infrastructure opportunities.",
+      "cities": [],
+      "evidence": "https://www.mlp.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 1
+      }
+    },
+    {
+      "id": "mizuho",
+      "name": "Mizuho",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Corporate banking"
+      ],
+      "url": "https://www.mizuhogroup.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.mizuhogroup.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 18
+      }
+    },
+    {
+      "id": "moelis",
+      "name": "Moelis & Company",
+      "type": "Advisory firm",
+      "roles": [
+        "Financial advisory",
+        "Restructuring",
+        "Capital advisory"
+      ],
+      "url": "https://www.moelis.com/careers/",
+      "note": "A corporate-advisory route; prepare for the specific team rather than a generic trading interview.",
+      "cities": [],
+      "evidence": "https://www.moelis.com/careers/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 15
+      }
+    },
+    {
+      "id": "morgan-stanley",
+      "name": "Morgan Stanley",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Investment management"
+      ],
+      "url": "https://www.morganstanley.com/people-opportunities",
+      "note": "Select the business division before comparing student and experienced routes.",
+      "cities": [],
+      "evidence": "https://www.morganstanley.com/people-opportunities",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers",
+        "us-banks"
+      ],
+      "collection_names": {
+        "investment-managers": "Morgan Stanley Investment Management"
+      },
+      "collection_roles": {
+        "investment-managers": [
+          "Investment research",
+          "Portfolio management",
+          "Investment analytics"
+        ]
+      },
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 2
+      }
+    },
+    {
+      "id": "mufg",
+      "name": "MUFG",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Corporate banking",
+        "Risk"
+      ],
+      "url": "https://careers.mufgamericas.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.mufgamericas.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 19
+      }
+    },
+    {
+      "id": "nomura",
+      "name": "Nomura",
+      "type": "Bank",
+      "roles": [
+        "Global markets",
+        "Investment banking",
+        "Quantitative analytics"
+      ],
+      "url": "https://www.nomura.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.nomura.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 17
+      }
+    },
+    {
+      "id": "point72",
+      "name": "Point72",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Systematic research",
+        "Technology"
+      ],
+      "url": "https://careers.point72.com/",
+      "note": "Compare discretionary investing, Cubist systematic research and technical career paths.",
+      "cities": [],
+      "evidence": "https://point72.com/",
+      "evidence_label": "Firm website",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 5
+      }
+    },
+    {
+      "id": "qrt",
+      "name": "Qube Research & Technologies",
+      "type": "Hedge fund",
+      "cities": [
+        "london",
+        "new-york",
+        "paris",
+        "dubai"
+      ],
+      "roles": [
+        "Research",
+        "Technology",
+        "Data"
+      ],
+      "url": "https://www.qube-rt.com/careers/",
+      "evidence": "https://www.qube-rt.com/contact-us",
+      "note": "Search the employer’s location filters and confirm the team’s focus on the specific posting.",
+      "collections": [
+        "hedge-funds"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 8
+      }
+    },
+    {
+      "id": "rbc",
+      "name": "RBC",
+      "type": "Bank",
+      "roles": [
+        "Capital markets",
+        "Investment banking",
+        "Risk"
+      ],
+      "url": "https://jobs.rbc.com/ca/en",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://jobs.rbc.com/ca/en",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 16
+      }
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance Technologies",
+      "type": "Hedge fund",
+      "roles": [
+        "Research",
+        "Programming",
+        "Systems"
+      ],
+      "url": "https://www.rentec.com/Careers.action",
+      "note": "Check the office carefully: roles may name New York City or East Setauket, which are different locations.",
+      "cities": [
+        "new-york"
+      ],
+      "evidence": "https://www.rentec.com/Careers.action",
+      "evidence_label": "Location source",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "hedge-funds"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 7
+      }
+    },
+    {
+      "id": "schonfeld",
+      "name": "Schonfeld Strategic Advisors",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Quantitative research",
+        "Technology"
+      ],
+      "url": "https://www.schonfeld.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.schonfeld.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 15
+      }
+    },
+    {
+      "id": "societe-generale",
+      "name": "Société Générale",
+      "type": "Bank",
+      "cities": [
+        "london",
+        "new-york",
+        "paris"
+      ],
+      "roles": [
+        "Quantitative analysis",
+        "Markets",
+        "Model validation"
+      ],
+      "url": "https://careers.societegenerale.com/en",
+      "evidence": "https://careers.societegenerale.com/en/Technical/all-job-offers",
+      "note": "Search French and English role titles, and distinguish internships from permanent roles.",
+      "collections": [
+        "us-banks"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 10
+      }
+    },
+    {
+      "id": "squarepoint",
+      "name": "Squarepoint Capital",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.squarepoint-capital.com/open-opportunities",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.squarepoint-capital.com/open-opportunities",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 14
+      }
+    },
+    {
+      "id": "two-sigma",
+      "name": "Two Sigma",
+      "type": "Hedge fund",
+      "cities": [
+        "london",
+        "new-york"
+      ],
+      "roles": [
+        "Quant research",
+        "Data science",
+        "Engineering"
+      ],
+      "url": "https://www.twosigma.com/careers/",
+      "evidence": "https://www.twosigma.com/contact-us/",
+      "note": "Compare research, engineering and other career paths; confirm the office on each vacancy.",
+      "collections": [
+        "hedge-funds"
+      ],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 3
+      }
+    },
+    {
+      "id": "ubs",
+      "name": "UBS",
+      "type": "Bank",
+      "roles": [
+        "Global markets",
+        "Investment banking",
+        "Wealth management"
+      ],
+      "url": "https://www.ubs.com/global/en/careers.html",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.ubs.com/global/en/careers.html",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 7
+      }
+    },
+    {
+      "id": "verition",
+      "name": "Verition Fund Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://www.verition.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.verition.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 19
+      }
+    },
+    {
+      "id": "viking",
+      "name": "Viking Global Investors",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Operations"
+      ],
+      "url": "https://vikingglobal.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://vikingglobal.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 16
+      }
+    },
+    {
+      "id": "wells-fargo",
+      "name": "Wells Fargo",
+      "type": "Bank",
+      "roles": [
+        "Corporate & investment banking",
+        "Risk",
+        "Technology"
+      ],
+      "url": "https://www.wellsfargojobs.com/en/",
+      "note": "Search by business and office; opportunities extend beyond the four featured cities.",
+      "cities": [],
+      "evidence": "https://www.wellsfargojobs.com/en/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": true,
+      "collection_priority": {
+        "us-banks": 1
+      },
+      "collection_order": {
+        "us-banks": 11
+      }
+    },
+    {
+      "id": "worldquant",
+      "name": "WorldQuant",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Data",
+        "Technology"
+      ],
+      "url": "https://www.worldquant.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.worldquant.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": true,
+      "collection_priority": {
+        "hedge-funds": 1
+      },
+      "collection_order": {
+        "hedge-funds": 17
+      }
+    },
+    {
+      "id": "acadian",
+      "name": "Acadian Asset Management",
+      "type": "Asset manager",
+      "roles": [
+        "Quantitative research",
+        "Portfolio management",
+        "Technology"
+      ],
+      "url": "https://www.acadian-asset.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.acadian-asset.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 43
+      }
+    },
+    {
+      "id": "alliancebernstein",
+      "name": "AllianceBernstein",
+      "type": "Asset manager",
+      "roles": [
+        "Research",
+        "Portfolio management",
+        "Trading"
+      ],
+      "url": "https://www.alliancebernstein.com/corporate/en/careers.html",
+      "note": "Review investment and research teams, and distinguish the role’s actual responsibilities.",
+      "cities": [],
+      "evidence": "https://www.alliancebernstein.com/corporate/en/careers.html",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "arrowstreet",
+      "name": "Arrowstreet Capital",
+      "type": "Asset manager",
+      "roles": [
+        "Quantitative research",
+        "Portfolio analytics",
+        "Technology"
+      ],
+      "url": "https://www.arrowstreetcapital.com/professional-careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.arrowstreetcapital.com/professional-careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 42
+      }
+    },
+    {
+      "id": "aspect",
+      "name": "Aspect Capital",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.aspectcapital.com/careers/",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.aspectcapital.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 21
+      }
+    },
+    {
+      "id": "blackrock",
+      "name": "BlackRock",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Portfolio analytics",
+        "Technology"
+      ],
+      "url": "https://careers.blackrock.com/",
+      "note": "Compare investing, portfolio analytics and technology roles; use the employer’s location filters.",
+      "cities": [],
+      "evidence": "https://careers.blackrock.com/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "blackstone",
+      "name": "Blackstone",
+      "type": "Asset manager",
+      "roles": [
+        "Private markets",
+        "Investment analysis",
+        "Portfolio operations"
+      ],
+      "url": "https://www.blackstone.com/careers/careers-blackstone/",
+      "note": "A private-markets manager: match preparation to credit, private equity, real estate or the actual team.",
+      "cities": [],
+      "evidence": "https://www.blackstone.com/careers/careers-blackstone/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bmo",
+      "name": "BMO",
+      "type": "Bank",
+      "roles": [
+        "Capital markets",
+        "Corporate banking",
+        "Analytics"
+      ],
+      "url": "https://jobs.bmo.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://jobs.bmo.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 27
+      }
+    },
+    {
+      "id": "bny",
+      "name": "BNY",
+      "type": "Bank",
+      "roles": [
+        "Investment management",
+        "Markets",
+        "Securities services"
+      ],
+      "url": "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html",
+      "note": "Distinguish BNY Investments roles from markets, custody and other group functions.",
+      "cities": [],
+      "evidence": "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers",
+        "us-banks"
+      ],
+      "collection_names": {
+        "investment-managers": "BNY Investments"
+      },
+      "collection_roles": {
+        "investment-managers": [
+          "Investment research",
+          "Portfolio management",
+          "Investment analytics"
+        ]
+      },
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 20
+      }
+    },
+    {
+      "id": "campbell",
+      "name": "Campbell & Company",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.campbell.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.campbell.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 44
+      }
+    },
+    {
+      "id": "canyon",
+      "name": "Canyon Partners",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Credit",
+        "Investment operations"
+      ],
+      "url": "https://www.canyonpartners.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.canyonpartners.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 35
+      }
+    },
+    {
+      "id": "cfm",
+      "name": "Capital Fund Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://jobs.cfm.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://jobs.cfm.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 22
+      }
+    },
+    {
+      "id": "capital-group",
+      "name": "Capital Group",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Portfolio services",
+        "Investment operations"
+      ],
+      "url": "https://www.capitalgroup.com/about-us/careers.html",
+      "note": "Look for research, investment support and early-career routes across the official job portal.",
+      "cities": [],
+      "evidence": "https://www.capitalgroup.com/about-us/careers.html",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One",
+      "type": "Bank",
+      "roles": [
+        "Analytics",
+        "Credit risk",
+        "Finance"
+      ],
+      "url": "https://www.capitalonecareers.com/",
+      "note": "A route to banking analytics and credit work; do not assume every banking role involves market trading.",
+      "cities": [],
+      "evidence": "https://www.capitalonecareers.com/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 25
+      }
+    },
+    {
+      "id": "caxton",
+      "name": "Caxton Associates",
+      "type": "Hedge fund",
+      "roles": [
+        "Macro investing",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://www.caxton.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.caxton.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 28
+      }
+    },
+    {
+      "id": "citizens",
+      "name": "Citizens",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Capital markets",
+        "Risk"
+      ],
+      "url": "https://jobs.citizensbank.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://jobs.citizensbank.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 44
+      }
+    },
+    {
+      "id": "crabel",
+      "name": "Crabel Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://crabel.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://crabel.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 45
+      }
+    },
+    {
+      "id": "credit-agricole",
+      "name": "Crédit Agricole",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Investment banking",
+        "Risk"
+      ],
+      "url": "https://groupecreditagricole.jobs/en/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://groupecreditagricole.jobs/en/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 31
+      }
+    },
+    {
+      "id": "davidson-kempner",
+      "name": "Davidson Kempner",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Credit",
+        "Technology"
+      ],
+      "url": "https://www.davidsonkempner.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.davidsonkempner.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 33
+      }
+    },
+    {
+      "id": "dimensional",
+      "name": "Dimensional Fund Advisors",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Portfolio management",
+        "Trading"
+      ],
+      "url": "https://careers.dimensional.com/",
+      "note": "Explore investment-management roles and internships through the official career site.",
+      "cities": [],
+      "evidence": "https://careers.dimensional.com/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dymon",
+      "name": "Dymon Asia",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.dymonasia.com/join-us/",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.dymonasia.com/join-us/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 25
+      }
+    },
+    {
+      "id": "emirates-nbd",
+      "name": "Emirates NBD",
+      "type": "Bank",
+      "cities": [
+        "dubai"
+      ],
+      "roles": [
+        "Banking",
+        "Risk",
+        "Technology"
+      ],
+      "url": "https://www.emiratesnbd.com/en/careers",
+      "evidence": "https://www.emiratesnbd.com/en/careers",
+      "note": "Review local vacancies and the stated conditions of each graduate or experienced route.",
+      "collections": [],
+      "regions": [],
+      "evidence_label": "Location source",
+      "priority": false
+    },
+    {
+      "id": "engineers-gate",
+      "name": "Engineers Gate",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading systems",
+        "Technology"
+      ],
+      "url": "https://www.eglp.com/#careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.eglp.com/#careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 48
+      }
+    },
+    {
+      "id": "farallon",
+      "name": "Farallon Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.faralloncapital.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.faralloncapital.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 32
+      }
+    },
+    {
+      "id": "fidelity",
+      "name": "Fidelity Investments",
+      "type": "Asset manager",
+      "roles": [
+        "Asset management",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://jobs.fidelity.com/en/",
+      "note": "Use the asset-management team filter to separate investment work from other Fidelity careers.",
+      "cities": [],
+      "evidence": "https://jobs.fidelity.com/en/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fifth-third",
+      "name": "Fifth Third Bank",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Capital markets",
+        "Risk"
+      ],
+      "url": "https://www.53.com/content/fifth-third/en/careers.html",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.53.com/content/fifth-third/en/careers.html",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 43
+      }
+    },
+    {
+      "id": "first-citizens",
+      "name": "First Citizens Bank",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Commercial finance",
+        "Risk"
+      ],
+      "url": "https://jobs.firstcitizens.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://jobs.firstcitizens.com/",
+      "evidence_label": "Office & role details",
+      "note": "Explore commercial banking, finance and technology roles using the official First Citizens careers portal.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 48
+      }
+    },
+    {
+      "id": "franklin-templeton",
+      "name": "Franklin Templeton",
+      "type": "Asset manager",
+      "roles": [
+        "Investment management",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://careers.franklintempleton.com/us/en/",
+      "note": "Check the specialist manager and team named on a role, as well as the group brand.",
+      "cities": [],
+      "evidence": "https://careers.franklintempleton.com/us/en/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "graham",
+      "name": "Graham Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Macro research",
+        "Systematic research",
+        "Trading"
+      ],
+      "url": "https://www.grahamcapital.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.grahamcapital.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 26
+      }
+    },
+    {
+      "id": "gsa",
+      "name": "GSA Capital",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.gsacapital.com/join-us",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.gsacapital.com/join-us",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 23
+      }
+    },
+    {
+      "id": "guggenheim",
+      "name": "Guggenheim Partners",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Investment management",
+        "Research"
+      ],
+      "url": "https://www.guggenheimpartners.com/firm/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.guggenheimpartners.com/firm/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 33
+      }
+    },
+    {
+      "id": "hbk",
+      "name": "HBK Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.hbk.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.hbk.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 38
+      }
+    },
+    {
+      "id": "houlihan-lokey",
+      "name": "Houlihan Lokey",
+      "type": "Advisory firm",
+      "roles": [
+        "Financial advisory",
+        "Restructuring",
+        "Valuation"
+      ],
+      "url": "https://hl.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://hl.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 34
+      }
+    },
+    {
+      "id": "hrt",
+      "name": "Hudson River Trading",
+      "type": "Trading firm",
+      "cities": [
+        "london",
+        "new-york"
+      ],
+      "roles": [
+        "Algorithm development",
+        "Software",
+        "Research"
+      ],
+      "url": "https://www.hudsonrivertrading.com/careers/",
+      "evidence": "https://www.hudsonrivertrading.com/careers/",
+      "note": "Use the location and function filters to find the team that matches your technical skills.",
+      "collections": [],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": false
+    },
+    {
+      "id": "huntington",
+      "name": "Huntington",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Capital markets",
+        "Risk"
+      ],
+      "url": "https://huntington-careers.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://huntington-careers.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 42
+      }
+    },
+    {
+      "id": "invesco",
+      "name": "Invesco",
+      "type": "Asset manager",
+      "roles": [
+        "Investment professionals",
+        "Portfolio risk",
+        "Quantitative analytics"
+      ],
+      "url": "https://careers.invesco.com/",
+      "note": "Search investment and analytics teams. The North America career site also links to other regional routes.",
+      "cities": [
+        "new-york"
+      ],
+      "evidence": "https://careers.invesco.com/",
+      "evidence_label": "Location source",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "jane-street",
+      "name": "Jane Street",
+      "type": "Trading firm",
+      "cities": [
+        "london",
+        "new-york"
+      ],
+      "roles": [
+        "Quantitative trading",
+        "Research",
+        "Software"
+      ],
+      "url": "https://www.janestreet.com/join-jane-street/open-roles/",
+      "evidence": "https://www.janestreet.com/culture/our-offices/",
+      "note": "Read the role-specific preparation material and responsibilities on the employer site.",
+      "collections": [],
+      "regions": [
+        "us"
+      ],
+      "evidence_label": "Location source",
+      "priority": false
+    },
+    {
+      "id": "keybank",
+      "name": "KeyBank",
+      "type": "Bank",
+      "roles": [
+        "Capital markets",
+        "Commercial banking",
+        "Risk"
+      ],
+      "url": "https://www.key.com/about/careers.html",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.key.com/about/careers.html",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 45
+      }
+    },
+    {
+      "id": "king-street",
+      "name": "King Street Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Credit",
+        "Investment operations"
+      ],
+      "url": "https://www.kingstreet.com/Culture_Careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.kingstreet.com/Culture_Careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 39
+      }
+    },
+    {
+      "id": "laurion",
+      "name": "Laurion Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "mailto:jobs@laurioncap.com",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.laurioncap.com/",
+      "evidence_label": "Official recruiting source",
+      "note": "The firm publishes a recruiting email on its official website. Use that contact for career enquiries.",
+      "careers_label": "Recruiting email",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 40
+      }
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx Asset Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://careers.lynxhedge.se/",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://careers.lynxhedge.se/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 49
+      }
+    },
+    {
+      "id": "mt-bank",
+      "name": "M&T Bank",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Treasury",
+        "Risk"
+      ],
+      "url": "https://www.mtb.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.mtb.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 47
+      }
+    },
+    {
+      "id": "macquarie",
+      "name": "Macquarie Group",
+      "type": "Bank",
+      "roles": [
+        "Commodities & global markets",
+        "Investment banking",
+        "Asset management"
+      ],
+      "url": "https://www.macquarie.com/us/en/careers.html",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.macquarie.com/us/en/careers.html",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 32
+      }
+    },
+    {
+      "id": "magnetar",
+      "name": "Magnetar",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Quantitative research",
+        "Technology"
+      ],
+      "url": "https://www.magnetar.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.magnetar.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 36
+      }
+    },
+    {
+      "id": "mashreq",
+      "name": "Mashreq",
+      "type": "Bank",
+      "cities": [
+        "dubai"
+      ],
+      "roles": [
+        "Banking",
+        "Markets",
+        "Data"
+      ],
+      "url": "https://www.mashreq.com/en/uae/about-us/careers/",
+      "evidence": "https://www.mashreq.com/en/uae/about-us/",
+      "note": "Check the business, location and seniority on the official career channel.",
+      "collections": [],
+      "regions": [],
+      "evidence_label": "Location source",
+      "priority": false
+    },
+    {
+      "id": "natwest",
+      "name": "NatWest Group",
+      "type": "Bank",
+      "roles": [
+        "Markets",
+        "Corporate banking",
+        "Risk"
+      ],
+      "url": "https://jobs.natwestgroup.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://jobs.natwestgroup.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 30
+      }
+    },
+    {
+      "id": "northern-trust",
+      "name": "Northern Trust",
+      "type": "Asset manager",
+      "roles": [
+        "Asset management",
+        "Quantitative research",
+        "Investment operations"
+      ],
+      "url": "https://www.northerntrust.com/united-states/about-us/careers",
+      "note": "Look for the asset-management function when targeting investing rather than servicing roles.",
+      "cities": [],
+      "evidence": "https://www.northerntrust.com/united-states/about-us/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "nuveen",
+      "name": "Nuveen",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Portfolio management",
+        "Investment operations"
+      ],
+      "url": "https://www.nuveen.com/global/about-us/careers",
+      "note": "Follow Nuveen’s official route to the group’s recruiting platform and confirm the employing team.",
+      "cities": [],
+      "evidence": "https://www.nuveen.com/global/about-us/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "paloma",
+      "name": "Paloma Partners",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Technology",
+        "Investment operations"
+      ],
+      "url": "https://www.paloma.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.paloma.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 37
+      }
+    },
+    {
+      "id": "pdt",
+      "name": "PDT Partners",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Software engineering",
+        "Data"
+      ],
+      "url": "https://pdtpartners.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://pdtpartners.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 24
+      }
+    },
+    {
+      "id": "perella-weinberg",
+      "name": "Perella Weinberg Partners",
+      "type": "Advisory firm",
+      "roles": [
+        "Financial advisory",
+        "Restructuring",
+        "Capital advisory"
+      ],
+      "url": "https://pwpartners.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://pwpartners.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 36
+      }
+    },
+    {
+      "id": "pgim",
+      "name": "PGIM",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Portfolio management",
+        "Technology"
+      ],
+      "url": "https://jobs.pgim.com/",
+      "note": "Use PGIM’s career route and identify the relevant investment business within the group.",
+      "cities": [],
+      "evidence": "https://www.pgim.com/careers",
+      "evidence_label": "About PGIM careers",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "pimco",
+      "name": "PIMCO",
+      "type": "Asset manager",
+      "roles": [
+        "Fixed income",
+        "Portfolio analytics",
+        "Trading"
+      ],
+      "url": "https://www.pimco.com/us/en/about-us/careers",
+      "note": "Compare investing, analytics and client roles; confirm the office and level on each vacancy.",
+      "cities": [],
+      "evidence": "https://www.pimco.com/us/en/about-us/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "piper-sandler",
+      "name": "Piper Sandler",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Equity research",
+        "Fixed income"
+      ],
+      "url": "https://www.pipersandler.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.pipersandler.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 39
+      }
+    },
+    {
+      "id": "pjt",
+      "name": "PJT Partners",
+      "type": "Advisory firm",
+      "roles": [
+        "Strategic advisory",
+        "Restructuring",
+        "Capital advisory"
+      ],
+      "url": "https://www.pjtpartners.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.pjtpartners.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 35
+      }
+    },
+    {
+      "id": "pnc",
+      "name": "PNC",
+      "type": "Bank",
+      "roles": [
+        "Corporate banking",
+        "Asset management",
+        "Risk"
+      ],
+      "url": "https://careers.pnc.com/global/en",
+      "note": "Review the team and programme conditions on the specific posting.",
+      "cities": [],
+      "evidence": "https://careers.pnc.com/global/en",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 23
+      }
+    },
+    {
+      "id": "quantbot",
+      "name": "Quantbot Technologies",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Trading systems",
+        "Data"
+      ],
+      "url": "https://www.quantbot.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.quantbot.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 30
+      }
+    },
+    {
+      "id": "raymond-james",
+      "name": "Raymond James",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Research",
+        "Wealth management"
+      ],
+      "url": "https://www.raymondjames.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.raymondjames.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 40
+      }
+    },
+    {
+      "id": "regions",
+      "name": "Regions Bank",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Corporate finance",
+        "Risk"
+      ],
+      "url": "https://careers.regions.com/us/en",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.regions.com/us/en",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 46
+      }
+    },
+    {
+      "id": "rothschild",
+      "name": "Rothschild & Co",
+      "type": "Advisory firm",
+      "roles": [
+        "Global advisory",
+        "Wealth management",
+        "Merchant banking"
+      ],
+      "url": "https://www.rothschildandco.com/en/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.rothschildandco.com/en/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 37
+      }
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "type": "Bank",
+      "roles": [
+        "Corporate & investment banking",
+        "Risk",
+        "Technology"
+      ],
+      "url": "https://www.santandercareers.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.santandercareers.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 28
+      }
+    },
+    {
+      "id": "sculptor",
+      "name": "Sculptor Capital Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Credit",
+        "Technology"
+      ],
+      "url": "https://www.sculptor.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.sculptor.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 34
+      }
+    },
+    {
+      "id": "smbc",
+      "name": "SMBC",
+      "type": "Bank",
+      "roles": [
+        "Capital markets",
+        "Corporate banking",
+        "Risk"
+      ],
+      "url": "https://careers.smbcgroup.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.smbcgroup.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 29
+      }
+    },
+    {
+      "id": "state-street",
+      "name": "State Street",
+      "type": "Bank",
+      "roles": [
+        "Investment management",
+        "Global markets",
+        "Technology"
+      ],
+      "url": "https://careers.statestreet.com/global/en",
+      "note": "Search State Street Investment Management as well as the wider group’s career areas.",
+      "cities": [],
+      "evidence": "https://careers.statestreet.com/global/en",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers",
+        "us-banks"
+      ],
+      "collection_names": {
+        "investment-managers": "State Street Investment Management"
+      },
+      "collection_roles": {
+        "investment-managers": [
+          "Investment research",
+          "Portfolio management",
+          "Investment analytics"
+        ]
+      },
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 21
+      }
+    },
+    {
+      "id": "stifel",
+      "name": "Stifel",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Equity research",
+        "Wealth management"
+      ],
+      "url": "https://www.stifel.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.stifel.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 38
+      }
+    },
+    {
+      "id": "t-rowe-price",
+      "name": "T. Rowe Price",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Investment technology"
+      ],
+      "url": "https://www.troweprice.com/en/us/careers",
+      "note": "Compare investment, technology and internship pathways using the current role descriptions.",
+      "cities": [],
+      "evidence": "https://www.troweprice.com/en/us/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "td",
+      "name": "TD Bank Group",
+      "type": "Bank",
+      "roles": [
+        "Capital markets",
+        "Commercial banking",
+        "Risk"
+      ],
+      "url": "https://careers.td.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.td.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 26
+      }
+    },
+    {
+      "id": "third-point",
+      "name": "Third Point",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Investment operations"
+      ],
+      "url": "mailto:recruiting@thirdpoint.com",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.thirdpoint.com/",
+      "evidence_label": "Official recruiting source",
+      "note": "The firm publishes a recruiting email on its official website. Use that contact for career enquiries.",
+      "careers_label": "Recruiting email",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 31
+      }
+    },
+    {
+      "id": "transtrend",
+      "name": "Transtrend",
+      "type": "Hedge fund",
+      "roles": [
+        "Systematic research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.transtrend.com/en/join-us/",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.transtrend.com/en/join-us/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 46
+      }
+    },
+    {
+      "id": "trexquant",
+      "name": "Trexquant Investment",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Data",
+        "Technology"
+      ],
+      "url": "https://trexquant.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://trexquant.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 41
+      }
+    },
+    {
+      "id": "truist",
+      "name": "Truist",
+      "type": "Bank",
+      "roles": [
+        "Investment banking",
+        "Commercial banking",
+        "Risk"
+      ],
+      "url": "https://careers.truist.com/us/en",
+      "note": "Search relevant business functions and compare the office listed on each role.",
+      "cities": [],
+      "evidence": "https://careers.truist.com/us/en",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 24
+      }
+    },
+    {
+      "id": "tudor",
+      "name": "Tudor Investment Corporation",
+      "type": "Hedge fund",
+      "roles": [
+        "Macro investing",
+        "Research",
+        "Technology"
+      ],
+      "url": "https://www.tudor.com/careers/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.tudor.com/careers/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 27
+      }
+    },
+    {
+      "id": "us-bank",
+      "name": "U.S. Bank",
+      "type": "Bank",
+      "roles": [
+        "Corporate banking",
+        "Risk",
+        "Finance"
+      ],
+      "url": "https://careers.usbank.com/global/en",
+      "note": "Use the nationwide search to find the business and location that fit your background.",
+      "cities": [],
+      "evidence": "https://careers.usbank.com/global/en",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "us-banks"
+      ],
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 22
+      }
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "type": "Asset manager",
+      "roles": [
+        "Investment management",
+        "Investment operations",
+        "Technology"
+      ],
+      "url": "https://www.vanguardjobs.com/",
+      "note": "Explore US locations as well as global roles; do not limit the search to New York.",
+      "cities": [],
+      "evidence": "https://www.vanguardjobs.com/",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "voloridge",
+      "name": "Voloridge Investment Management",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Data science",
+        "Technology"
+      ],
+      "url": "https://www.voloridge.com/join-our-team",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.voloridge.com/join-our-team",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 47
+      }
+    },
+    {
+      "id": "walleye",
+      "name": "Walleye Capital",
+      "type": "Hedge fund",
+      "roles": [
+        "Investment teams",
+        "Quantitative research",
+        "Technology"
+      ],
+      "url": "https://www.walleye.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.walleye.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 29
+      }
+    },
+    {
+      "id": "wellington",
+      "name": "Wellington Management",
+      "type": "Asset manager",
+      "roles": [
+        "Investment research",
+        "Trading",
+        "Technology"
+      ],
+      "url": "https://www.wellington.com/en/about-us/careers",
+      "note": "Compare investment, technology and early-career opportunities across the available offices.",
+      "cities": [],
+      "evidence": "https://www.wellington.com/en/about-us/careers",
+      "evidence_label": "Office & role details",
+      "regions": [
+        "us"
+      ],
+      "collections": [
+        "investment-managers"
+      ],
+      "priority": false
+    },
+    {
+      "id": "william-blair",
+      "name": "William Blair",
+      "type": "Advisory firm",
+      "roles": [
+        "Investment banking",
+        "Equity research",
+        "Investment management"
+      ],
+      "url": "https://www.williamblair.com/careers",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://www.williamblair.com/careers",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 41
+      }
+    },
+    {
+      "id": "winton",
+      "name": "Winton",
+      "type": "Hedge fund",
+      "roles": [
+        "Quantitative research",
+        "Data",
+        "Technology"
+      ],
+      "url": "https://www.winton.com/opportunities",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds"
+      ],
+      "evidence": "https://www.winton.com/opportunities",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "hedge-funds": 2
+      },
+      "collection_order": {
+        "hedge-funds": 20
+      }
+    },
+    {
+      "id": "zions",
+      "name": "Zions Bancorporation",
+      "type": "Bank",
+      "roles": [
+        "Commercial banking",
+        "Capital markets",
+        "Risk"
+      ],
+      "url": "https://careers.zionsbancorp.com/",
+      "cities": [],
+      "regions": [
+        "us"
+      ],
+      "location_scope": "global",
+      "collections": [
+        "us-banks"
+      ],
+      "evidence": "https://careers.zionsbancorp.com/",
+      "evidence_label": "Office & role details",
+      "note": "Use the official recruiting route to find the relevant team, role level and location.",
+      "priority": false,
+      "collection_priority": {
+        "us-banks": 2
+      },
+      "collection_order": {
+        "us-banks": 49
+      }
+    }
+  ],
+  "hub_faqs": [
+    [
+      "Where should I start if I want to work in finance?",
+      "Start by comparing the actual work in different roles. Choose a role family, then a city and entry route. Build evidence against real job requirements before applying."
+    ],
+    [
+      "Are these live finance job listings?",
+      "No. The guides and directory help you research careers and employers. Official employer websites show current vacancies, deadlines and eligibility."
+    ],
+    [
+      "Do I need a finance degree for trading or quant roles?",
+      "Requirements vary. Some teams recruit from mathematics, science and engineering; others need particular finance knowledge or qualifications. Use the job description as your reference."
+    ],
+    [
+      "Which city is best for a finance career?",
+      "The useful comparison is where your target role, eligibility, language skills and personal circumstances fit. The city guides explain different routes rather than declaring one universal winner."
+    ]
+  ],
+  "directory_faqs": [
+    [
+      "Does an employer being listed mean it is hiring now?",
+      "No. This is a curated research directory. The official careers page determines current vacancies and the cities in which those roles are available."
+    ],
+    [
+      "How do saved firms work?",
+      "With JavaScript enabled, saved firm IDs stay in local browser storage on this device. No account is created. You can remove firms by pressing Saved again and export a CSV."
+    ],
+    [
+      "Can I apply through this site?",
+      "Applications go through the official employer site. This website does not collect CVs or submit applications."
+    ],
+    [
+      "Are trading firms here the same as funded-account challenges?",
+      "This directory covers employers to research for salaried finance roles. A paid funded-account evaluation is a different product and is not an employment offer."
+    ]
+  ],
+  "employer_collections": [
+    {
+      "key": "us-banks",
+      "slug": "us-bank-careers",
+      "title": "50 banks & investment banking firms: careers links",
+      "short_title": "50 banks",
+      "description": "Explore 50 major banks and investment-banking employers, with a priority shortlist first and official application links.",
+      "intro": "Start with major institutional markets and advisory platforms, then explore the wider banking and advisory list. Compare the actual business, office and role before choosing how to prepare.",
+      "selection": "Fifty banks and investment-banking/advisory employers with US or global recruiting routes. The first group prioritises prominent institutional markets and advisory platforms; the wider group includes specialist advisory, commercial and servicing banks. This is an editorial application shortlist, not a ranking of salaries or employer quality.",
+      "roles": [
+        [
+          "Markets",
+          "Look for sales, trading, structuring and desk analytics. Product and team responsibilities matter."
+        ],
+        [
+          "Investment banking & advisory",
+          "Look for coverage, mergers and acquisitions, capital markets and restructuring. Prioritise accounting and valuation evidence."
+        ],
+        [
+          "Corporate banking, risk & technology",
+          "Look for credit, treasury, analytics, software and risk roles that match your background."
+        ]
+      ],
+      "faq": [
+        [
+          "How are the first twenty employers chosen?",
+          "The priority group emphasises prominent institutional markets and advisory platforms relevant to these career guides. It is an editorial starting point; the best employer for you depends on the role, team and location."
+        ],
+        [
+          "Which banks hire graduates?",
+          "Check each employer’s current student and graduate programmes. Graduation windows, office availability and eligibility vary by programme."
+        ]
+      ],
+      "priority_title": "Priority shortlist",
+      "more_title": "More banks & advisory firms"
+    },
+    {
+      "key": "investment-managers",
+      "slug": "investment-manager-careers",
+      "title": "20 major investment managers: careers & application links",
+      "short_title": "20 investment managers",
+      "description": "Find official careers pages for 20 major investment managers, including BlackRock, Vanguard, Fidelity, PIMCO and Capital Group.",
+      "intro": "Investment managers hire across research, portfolio construction, trading, investment operations and technology. Start with the investment process or function you want to contribute to, then search the relevant team.",
+      "selection": "Twenty established investment-management employers with US career routes, spanning public and private markets. Listed alphabetically; this is a career shortlist, not an AUM, performance or employer-quality ranking.",
+      "roles": [
+        [
+          "Research & portfolio work",
+          "Search for investment analyst, research associate, portfolio analyst and asset-class-specific roles."
+        ],
+        [
+          "Trading & quantitative work",
+          "Search for execution, portfolio analytics, quantitative research, risk and investment technology."
+        ],
+        [
+          "Choose the right business",
+          "Some links go to a banking or insurance parent. Select the named asset-management business in its careers portal."
+        ]
+      ],
+      "faq": [
+        [
+          "Are these the twenty largest managers by assets?",
+          "No. The selection is a practical set of major employers and career routes, not a strict league table. Firm size, investment performance and suitability as an employer are different measures."
+        ],
+        [
+          "Is Blackstone the same as BlackRock?",
+          "No. They are separate firms with separate careers websites and different mixes of investment businesses."
+        ],
+        [
+          "Why do some managers use a parent company’s careers site?",
+          "Investment-management businesses can share recruiting systems with a wider banking or insurance group. Use the business name and role filters to find the relevant team."
+        ]
+      ]
+    },
+    {
+      "key": "hedge-funds",
+      "slug": "hedge-fund-careers",
+      "title": "50 hedge fund & systematic investing employers: careers links",
+      "short_title": "50 hedge funds",
+      "description": "Explore 50 hedge-fund and systematic-investment employers, with a priority shortlist first and official careers or recruiting contacts.",
+      "intro": "Start with established hedge-fund platforms, then broaden your search across macro, systematic, equity, credit and multi-strategy investment teams. Search investment roles and the technology, data and operational teams that support them.",
+      "selection": "Fifty hedge-fund and systematic-investment employers. The priority group is an editorial selection of prominent, established platforms, followed by a wider research list. The order does not rank fund performance, compensation or interview difficulty.",
+      "roles": [
+        [
+          "Systematic research",
+          "Prioritise statistical reasoning, coding, experiment design and an honest project walkthrough."
+        ],
+        [
+          "Discretionary investing",
+          "Build evidence in company, industry, credit or macro research according to the strategy and team."
+        ],
+        [
+          "Technology & data",
+          "Investigate engineering, data and infrastructure roles on their own merits rather than assuming an automatic move into investing."
+        ]
+      ],
+      "faq": [
+        [
+          "Do hedge funds only recruit experienced investors?",
+          "No. Some firms advertise internships, graduate or academy programmes as well as experienced roles. Availability depends on the firm and team."
+        ],
+        [
+          "Is Citadel the same as Citadel Securities?",
+          "No. Citadel is an investment-management business; Citadel Securities is a separate market-making business with its own careers site."
+        ],
+        [
+          "Do all fifty have jobs in New York City?",
+          "No. Search the exact office on the official recruiting route. US opportunities can be in Connecticut, Long Island, Boston, Chicago or elsewhere; some managers mainly recruit in other countries."
+        ],
+        [
+          "Why do some entries link to a recruiting email?",
+          "Some firms publish a recruiting contact instead of a public job board. Those entries are labelled Recruiting email and link to the official website that publishes the address."
+        ]
+      ],
+      "priority_title": "Priority shortlist",
+      "more_title": "More hedge funds & systematic managers"
+    }
+  ]
+}

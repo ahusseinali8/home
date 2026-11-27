@@ -1,0 +1,97 @@
+{
+  "/careers/": {
+    "title": "Finance careers in London, New York, Paris & Dubai",
+    "description": "Explore finance career paths, trading and quant roles, salaries and firms to apply to in London, New York, Paris and Dubai.",
+    "kind": "CollectionPage"
+  },
+  "/careers/finance-career-paths/": {
+    "title": "Finance career paths: what the different roles actually do",
+    "description": "Compare trading, quantitative research, investment banking, asset management, risk and corporate finance by work, skills and entry route.",
+    "kind": "Article"
+  },
+  "/careers/quant-trader-vs-researcher-vs-developer/": {
+    "title": "Quant trader vs researcher vs developer: which role fits you?",
+    "description": "Understand the differences between quantitative trading, quantitative research and quant development, with project ideas and interview preparation.",
+    "kind": "Article"
+  },
+  "/careers/how-to-get-a-job-in-finance/": {
+    "title": "How to get a job in finance: a practical application plan",
+    "description": "Choose a finance role, build relevant evidence and organise applications across London, New York, Paris and Dubai.",
+    "kind": "Article"
+  },
+  "/careers/how-to-get-into-trading/": {
+    "title": "How to get into trading: banks, market makers and systematic firms",
+    "description": "Compare entry routes into institutional trading, the skills to prepare and the evidence to build before applying.",
+    "kind": "Article"
+  },
+  "/careers/finance-cv/": {
+    "title": "Finance CV guide: show evidence that fits the role",
+    "description": "Write a clearer finance CV for trading, research, engineering or analyst applications, with practical example rewrites.",
+    "kind": "Article"
+  },
+  "/careers/quant-finance-projects/": {
+    "title": "Quant finance projects that show how you think",
+    "description": "Four practical project briefs for quant research, trading and development applications, with evaluation criteria and common mistakes.",
+    "kind": "Article"
+  },
+  "/careers/finance-interview-preparation/": {
+    "title": "Finance interview preparation: a plan by role",
+    "description": "Prepare for finance interviews with role-specific study priorities, a project walkthrough and a practical mock-interview routine.",
+    "kind": "Article"
+  },
+  "/careers/finance-salaries/": {
+    "title": "Finance & trading salaries: London, New York, Paris and Dubai",
+    "description": "Compare finance compensation carefully: sourced London and New York examples, plus a practical framework for Paris and Dubai offers.",
+    "kind": "Article"
+  },
+  "/careers/master-financial-engineering-worth-it/": {
+    "title": "Is a Master of Financial Engineering worth it? A decision framework",
+    "description": "Evaluate an MFE using target roles, curriculum, employment outcomes, total cost and alternatives before committing.",
+    "kind": "Article"
+  },
+  "/careers/london/": {
+    "title": "Finance careers in London: jobs, firms & salaries",
+    "description": "Explore finance careers in London: trading and quant roles, employers to research, application routes and salary context.",
+    "kind": "Article"
+  },
+  "/careers/new-york/": {
+    "title": "Finance careers in New York: jobs, firms & salaries",
+    "description": "Explore finance careers in New York: institutional trading, quantitative research, engineering, employers and compensation evidence.",
+    "kind": "Article"
+  },
+  "/careers/paris/": {
+    "title": "Finance careers in Paris: jobs, firms & salaries",
+    "description": "Explore finance careers in Paris: quant and markets roles, stages, employer research, French search terms and salary comparisons.",
+    "kind": "Article"
+  },
+  "/careers/dubai/": {
+    "title": "Finance careers in Dubai: jobs, firms & salaries",
+    "description": "Explore finance careers in Dubai: banks and investment firms, role targeting, local application checks and compensation packages.",
+    "kind": "Article"
+  },
+  "/careers/firms/": {
+    "title": "Finance & trading firms to apply to: London, New York, Paris & Dubai",
+    "description": "Browse 50 banks, 20 investment managers and 50 hedge-fund employers. Filter by location and business, save a shortlist and follow official careers links.",
+    "kind": "CollectionPage"
+  },
+  "/careers/us-bank-careers/": {
+    "title": "50 banks & investment banking firms: careers links",
+    "description": "Explore 50 major banks and investment-banking employers, with a priority shortlist first and official application links.",
+    "kind": "Article"
+  },
+  "/careers/investment-manager-careers/": {
+    "title": "20 major investment managers: careers & application links",
+    "description": "Find official careers pages for 20 major investment managers, including BlackRock, Vanguard, Fidelity, PIMCO and Capital Group.",
+    "kind": "Article"
+  },
+  "/careers/hedge-fund-careers/": {
+    "title": "50 hedge fund & systematic investing employers: careers links",
+    "description": "Explore 50 hedge-fund and systematic-investment employers, with a priority shortlist first and official careers or recruiting contacts.",
+    "kind": "Article"
+  },
+  "/careers/employer-careers-links/": {
+    "title": "Bank, investment manager & hedge fund careers: official links",
+    "description": "Official application links for 50 banks, 20 investment managers and 50 hedge-fund employers, plus trading firms and international employers.",
+    "kind": "CollectionPage"
+  }
+}
