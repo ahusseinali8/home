@@ -4,7 +4,7 @@
     "lastmod": "2026-11-27"
   },
   "/careers/": {
-    "sha256": "6997fa7e06e722dabf6caa9b9c6c67cb1b7062eb562d2d549449a786cbe1cdac",
+    "sha256": "6019924ce047e7c26da2388dcea6a0946d416d60b95c39f9cced1b4858023137",
     "lastmod": "2026-11-27"
   },
   "/careers/dubai/": {
@@ -12,7 +12,7 @@
     "lastmod": "2026-11-27"
   },
   "/careers/employer-careers-links/": {
-    "sha256": "f19efa682d506ee28d938e03c04eb359d8f32611997533be1ec27f27fb34a1c1",
+    "sha256": "009628b3adaa859f65d580d0f4469f970c18e7ce9b7b005cb5430237c64c48b9",
     "lastmod": "2026-11-27"
   },
   "/careers/finance-career-paths/": {
@@ -31,12 +31,16 @@
     "sha256": "daf3114abdf19ff98acbf9712d6c3d7191048adc83a4a9293be0e689c19ad20b",
     "lastmod": "2026-11-27"
   },
+  "/careers/financial-data-provider-careers/": {
+    "sha256": "81c534887d6c0d6e20b09c7f459bb1e336bd3333c11b1181a8a2cd42453a9def",
+    "lastmod": "2026-11-27"
+  },
   "/careers/firms/": {
-    "sha256": "380617f8c7ed6a991f2e4c7eb96916a8c01e9b603f3e63a69574adf14f59886f",
+    "sha256": "db3dbac9dbb561d209ae53b041f3d12b62d01c39419393cbd850e0861607aecf",
     "lastmod": "2026-11-27"
   },
   "/careers/hedge-fund-careers/": {
-    "sha256": "683c5a64db914198ceeddf07dbed01a5eaab0f1a327d29a36a881b498586526d",
+    "sha256": "c797f40e316979c9b90b98c6854687e1d54915e3c32adb02513e17bffbf7c634",
     "lastmod": "2026-11-27"
   },
   "/careers/how-to-get-a-job-in-finance/": {
@@ -48,7 +52,7 @@
     "lastmod": "2026-11-27"
   },
   "/careers/investment-manager-careers/": {
-    "sha256": "de77c7cb3c58e3e4caffa621631e73b138b9f0680d1ee2ee95e08633144cf19e",
+    "sha256": "a8ff99c9eb88c4addf481f33855641168e7074c3b39bd94496d1aa92dc12b119",
     "lastmod": "2026-11-27"
   },
   "/careers/london/": {
@@ -76,7 +80,7 @@
     "lastmod": "2026-11-27"
   },
   "/careers/us-bank-careers/": {
-    "sha256": "3c4ad6bf38a9502278338199e4fe6212887510270dafefa2dfdffd4bd8a0acd6",
+    "sha256": "ec572484e4f7c069b8c2482ecd71ca38a5e4759edce4ef7b85c4296bd4cb4fe6",
     "lastmod": "2026-11-27"
   }
 }

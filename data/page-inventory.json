@@ -71,7 +71,7 @@
   },
   "/careers/firms/": {
     "title": "Finance & trading firms to apply to: London, New York, Paris & Dubai",
-    "description": "Browse 50 banks, 20 investment managers and 50 hedge-fund employers. Filter by location and business, save a shortlist and follow official careers links.",
+    "description": "Browse 50 banks, 20 investment managers, 50 hedge-fund employers and 20 financial data and services firms. Filter by location and business, save a shortlist and follow official careers links.",
     "kind": "CollectionPage"
   },
   "/careers/us-bank-careers/": {
@@ -89,9 +89,14 @@
     "description": "Explore 50 hedge-fund and systematic-investment employers, with a priority shortlist first and official careers or recruiting contacts.",
     "kind": "Article"
   },
+  "/careers/financial-data-provider-careers/": {
+    "title": "20 financial data, index & analytics providers: careers links",
+    "description": "Find careers at Bloomberg, S&P Global, MSCI, Moody’s, LSEG and other major financial data, index, ratings and market-services employers.",
+    "kind": "Article"
+  },
   "/careers/employer-careers-links/": {
-    "title": "Bank, investment manager & hedge fund careers: official links",
-    "description": "Official application links for 50 banks, 20 investment managers and 50 hedge-fund employers, plus trading firms and international employers.",
+    "title": "Finance employer careers: banks, funds, data & services",
+    "description": "Official application links for 50 banks, 20 investment managers and 50 hedge-fund employers and 20 financial data and services firms, plus trading firms and international employers.",
     "kind": "CollectionPage"
   }
 }

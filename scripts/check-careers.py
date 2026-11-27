@@ -68,9 +68,11 @@ directory=(ROOT/'careers/firms/index.html').read_text()
 assert directory.count('class="firm-card"')==len(firms)
 sources_page=(ROOT/'careers/employer-careers-links/index.html').read_text()
 for f in firms:assert f['url'] in sources_page,(f['id'],'missing careers source')
-assert '{options}' not in directory and '{types}' not in directory
+assert all('{'+key+'}' not in directory for key in ['options','types','list_options'])
+assert 'value="data-services"' in directory
+assert 'refinitiv' in directory and 'ftse russell' in directory
 for f in firms:assert 'data-firm="'+f['id']+'"' in directory
-for key,n in [('investment-managers',20),('hedge-funds',50),('us-banks',50)]:
+for key,n in [('investment-managers',20),('hedge-funds',50),('us-banks',50),('data-services',20)]:
  slug=next(c['slug'] for c in json.loads((ROOT/'data/careers.json').read_text())['employer_collections'] if c['key']==key)
  page=(ROOT/'careers'/slug/'index.html').read_text()
  assert page.count('data-outbound="employer"')==n,(slug,'careers link count')

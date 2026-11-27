@@ -936,6 +936,37 @@
       }
     },
     {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "type": "Financial data & services",
+      "roles": [
+        "Market data",
+        "Financial analytics",
+        "Data engineering"
+      ],
+      "url": "https://www.bloomberg.com/company/careers/",
+      "evidence": "https://www.bloomberg.com/company/careers/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 0
+      },
+      "priority": true,
+      "aliases": [
+        "Bloomberg Terminal",
+        "Bloomberg Indices"
+      ],
+      "note": "Explore market data, analytics, engineering, product and client-facing teams."
+    },
+    {
       "id": "bnp-paribas",
       "name": "BNP Paribas",
       "type": "Bank",
@@ -1228,6 +1259,68 @@
       }
     },
     {
+      "id": "factset",
+      "name": "FactSet",
+      "type": "Financial data & services",
+      "roles": [
+        "Financial data",
+        "Portfolio analytics",
+        "Client solutions"
+      ],
+      "url": "https://www.factset.com/careers",
+      "evidence": "https://www.factset.com/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 5
+      },
+      "priority": true,
+      "aliases": [
+        "FactSet Research Systems"
+      ],
+      "note": "Explore data, research, analytics, software and client-solutions career paths."
+    },
+    {
+      "id": "fitch",
+      "name": "Fitch Group",
+      "type": "Financial data & services",
+      "roles": [
+        "Credit ratings",
+        "Credit research",
+        "Risk analytics"
+      ],
+      "url": "https://careers.fitch.group/",
+      "evidence": "https://careers.fitch.group/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 7
+      },
+      "priority": true,
+      "aliases": [
+        "Fitch Ratings",
+        "Fitch Solutions",
+        "BMI"
+      ],
+      "note": "Search the ratings, research, data and risk businesses through the group careers portal."
+    },
+    {
       "id": "goldman-sachs",
       "name": "Goldman Sachs",
       "type": "Bank",
@@ -1299,6 +1392,37 @@
       "collection_order": {
         "us-banks": 8
       }
+    },
+    {
+      "id": "ice",
+      "name": "Intercontinental Exchange (ICE)",
+      "type": "Financial data & services",
+      "roles": [
+        "Market data",
+        "Fixed-income analytics",
+        "Technology"
+      ],
+      "url": "https://www.ice.com/careers",
+      "evidence": "https://www.ice.com/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 8
+      },
+      "priority": true,
+      "aliases": [
+        "ICE Data Services",
+        "NYSE"
+      ],
+      "note": "Explore data and analytics as well as exchange, clearing and technology teams."
     },
     {
       "id": "jefferies",
@@ -1394,6 +1518,38 @@
       "collection_order": {
         "us-banks": 13
       }
+    },
+    {
+      "id": "lseg",
+      "name": "LSEG",
+      "type": "Financial data & services",
+      "roles": [
+        "Financial data",
+        "Index research",
+        "Analytics"
+      ],
+      "url": "https://www.lseg.com/en/careers",
+      "evidence": "https://www.lseg.com/en/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 4
+      },
+      "priority": true,
+      "aliases": [
+        "London Stock Exchange Group",
+        "Refinitiv",
+        "FTSE Russell"
+      ],
+      "note": "Look for data and analytics roles alongside FTSE Russell index and research opportunities."
     },
     {
       "id": "man-group",
@@ -1538,6 +1694,37 @@
       }
     },
     {
+      "id": "moodys",
+      "name": "Moody’s",
+      "type": "Financial data & services",
+      "roles": [
+        "Credit research",
+        "Risk analytics",
+        "Data science"
+      ],
+      "url": "https://careers.moodys.com/en",
+      "evidence": "https://careers.moodys.com/en",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 3
+      },
+      "priority": true,
+      "aliases": [
+        "Moody’s Ratings",
+        "Moody’s Analytics"
+      ],
+      "note": "Choose between ratings, analytics and technical teams according to the work you want."
+    },
+    {
       "id": "morgan-stanley",
       "name": "Morgan Stanley",
       "type": "Bank",
@@ -1577,6 +1764,68 @@
       }
     },
     {
+      "id": "morningstar",
+      "name": "Morningstar",
+      "type": "Financial data & services",
+      "roles": [
+        "Investment research",
+        "Data analytics",
+        "Technology"
+      ],
+      "url": "https://www.morningstar.com/company/careers",
+      "evidence": "https://www.morningstar.com/company/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 6
+      },
+      "priority": true,
+      "aliases": [
+        "Morningstar Sustainalytics",
+        "Morningstar Indexes"
+      ],
+      "note": "Compare research, data, index, technology and client-facing functions."
+    },
+    {
+      "id": "msci",
+      "name": "MSCI",
+      "type": "Financial data & services",
+      "roles": [
+        "Index research",
+        "Portfolio analytics",
+        "Data science"
+      ],
+      "url": "https://careers.msci.com/",
+      "evidence": "https://careers.msci.com/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 2
+      },
+      "priority": true,
+      "aliases": [
+        "MSCI Indexes",
+        "MSCI Analytics"
+      ],
+      "note": "Compare index, portfolio analytics, research, data and technology roles."
+    },
+    {
       "id": "mufg",
       "name": "MUFG",
       "type": "Bank",
@@ -1604,6 +1853,38 @@
       "collection_order": {
         "us-banks": 19
       }
+    },
+    {
+      "id": "nasdaq",
+      "name": "Nasdaq",
+      "type": "Financial data & services",
+      "roles": [
+        "Index solutions",
+        "Market data",
+        "Financial technology"
+      ],
+      "url": "https://www.nasdaq.com/about/careers",
+      "evidence": "https://www.nasdaq.com/about/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 9
+      },
+      "priority": true,
+      "aliases": [
+        "Nasdaq Global Indexes",
+        "Nasdaq Calypso",
+        "Adenza"
+      ],
+      "note": "Compare index, market-data and financial-technology roles across the group."
     },
     {
       "id": "nomura",
@@ -1753,6 +2034,39 @@
       "collection_order": {
         "hedge-funds": 7
       }
+    },
+    {
+      "id": "sp-global",
+      "name": "S&P Global",
+      "type": "Financial data & services",
+      "roles": [
+        "Index research",
+        "Credit ratings",
+        "Market intelligence"
+      ],
+      "url": "https://careers.spglobal.com/",
+      "evidence": "https://careers.spglobal.com/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 1
+      },
+      "collection_order": {
+        "data-services": 1
+      },
+      "priority": true,
+      "aliases": [
+        "Standard & Poor’s",
+        "S&P Dow Jones Indices",
+        "S&P Global Ratings",
+        "S&P Global Market Intelligence"
+      ],
+      "note": "Search the relevant division: indices, ratings, market intelligence or another data business."
     },
     {
       "id": "schonfeld",
@@ -2071,6 +2385,36 @@
       "priority": false
     },
     {
+      "id": "alphasense",
+      "name": "AlphaSense",
+      "type": "Financial data & services",
+      "roles": [
+        "Research technology",
+        "Data science",
+        "Client solutions"
+      ],
+      "url": "https://www.alpha-sense.com/careers/",
+      "evidence": "https://www.alpha-sense.com/careers/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 19
+      },
+      "priority": false,
+      "aliases": [
+        "Alpha Sense"
+      ],
+      "note": "Explore research-platform, AI, data, engineering and client-facing roles."
+    },
+    {
       "id": "arrowstreet",
       "name": "Arrowstreet Capital",
       "type": "Asset manager",
@@ -2239,6 +2583,36 @@
       }
     },
     {
+      "id": "broadridge",
+      "name": "Broadridge",
+      "type": "Financial data & services",
+      "roles": [
+        "Capital-markets technology",
+        "Data analytics",
+        "Client solutions"
+      ],
+      "url": "https://www.broadridge.com/careers/",
+      "evidence": "https://www.broadridge.com/careers/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 12
+      },
+      "priority": false,
+      "aliases": [
+        "Broadridge Financial Solutions"
+      ],
+      "note": "Look for capital-markets technology, analytics, product and investment-services roles."
+    },
+    {
       "id": "campbell",
       "name": "Campbell & Company",
       "type": "Hedge fund",
@@ -2405,6 +2779,37 @@
       }
     },
     {
+      "id": "cboe",
+      "name": "Cboe Global Markets",
+      "type": "Financial data & services",
+      "roles": [
+        "Market data",
+        "Index products",
+        "Technology"
+      ],
+      "url": "https://careers.cboe.com/us/en",
+      "evidence": "https://careers.cboe.com/us/en",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 17
+      },
+      "priority": false,
+      "aliases": [
+        "Cboe",
+        "Cboe Global Indices"
+      ],
+      "note": "Explore exchange, index, data-product and technology opportunities."
+    },
+    {
       "id": "citizens",
       "name": "Citizens",
       "type": "Bank",
@@ -2432,6 +2837,36 @@
       "collection_order": {
         "us-banks": 44
       }
+    },
+    {
+      "id": "cme",
+      "name": "CME Group",
+      "type": "Financial data & services",
+      "roles": [
+        "Derivatives data",
+        "Quantitative analytics",
+        "Technology"
+      ],
+      "url": "https://www.cmegroup.com/careers.html",
+      "evidence": "https://www.cmegroup.com/careers.html",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 16
+      },
+      "priority": false,
+      "aliases": [
+        "Chicago Mercantile Exchange"
+      ],
+      "note": "Search derivatives-market data, analytics, clearing and technology teams."
     },
     {
       "id": "crabel",
@@ -2521,6 +2956,38 @@
       }
     },
     {
+      "id": "deutsche-boerse",
+      "name": "Deutsche Börse Group",
+      "type": "Financial data & services",
+      "roles": [
+        "Index analytics",
+        "Market data",
+        "Financial technology"
+      ],
+      "url": "https://careers.deutsche-boerse.com/",
+      "evidence": "https://careers.deutsche-boerse.com/",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 10
+      },
+      "priority": false,
+      "aliases": [
+        "ISS STOXX",
+        "STOXX",
+        "SimCorp"
+      ],
+      "note": "Search group businesses spanning indices, analytics, investment software and market infrastructure."
+    },
+    {
       "id": "dimensional",
       "name": "Dimensional Fund Advisors",
       "type": "Asset manager",
@@ -2541,6 +3008,36 @@
         "investment-managers"
       ],
       "priority": false
+    },
+    {
+      "id": "dtcc",
+      "name": "DTCC",
+      "type": "Financial data & services",
+      "roles": [
+        "Clearing & settlement",
+        "Risk analytics",
+        "Technology"
+      ],
+      "url": "https://www.dtcc.com/about/careers",
+      "evidence": "https://www.dtcc.com/about/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 15
+      },
+      "priority": false,
+      "aliases": [
+        "Depository Trust & Clearing Corporation"
+      ],
+      "note": "Explore market-infrastructure roles in risk, data, operations and technology."
     },
     {
       "id": "dymon",
@@ -2617,6 +3114,36 @@
       "collection_order": {
         "hedge-funds": 48
       }
+    },
+    {
+      "id": "euronext",
+      "name": "Euronext",
+      "type": "Financial data & services",
+      "roles": [
+        "Market data",
+        "Indices",
+        "Technology"
+      ],
+      "url": "https://www.euronext.com/en/about/careers",
+      "evidence": "https://www.euronext.com/en/about/careers",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 18
+      },
+      "priority": false,
+      "aliases": [
+        "Euronext Indices"
+      ],
+      "note": "Compare market-data, indices, exchange and technology roles across the available offices."
     },
     {
       "id": "farallon",
@@ -2726,6 +3253,36 @@
       "collection_order": {
         "us-banks": 48
       }
+    },
+    {
+      "id": "fis",
+      "name": "FIS",
+      "type": "Financial data & services",
+      "roles": [
+        "Trading technology",
+        "Risk software",
+        "Product analytics"
+      ],
+      "url": "https://careers.fisglobal.com/us/en",
+      "evidence": "https://careers.fisglobal.com/us/en",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 13
+      },
+      "priority": false,
+      "aliases": [
+        "FIS Global"
+      ],
+      "note": "Explore financial-software, risk, product and client-solutions roles; use the business filters."
     },
     {
       "id": "franklin-templeton",
@@ -3678,6 +4235,36 @@
       }
     },
     {
+      "id": "six",
+      "name": "SIX",
+      "type": "Financial data & services",
+      "roles": [
+        "Financial information",
+        "Market data",
+        "Technology"
+      ],
+      "url": "https://www.six-group.com/en/careers.html",
+      "evidence": "https://www.six-group.com/en/careers.html",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 11
+      },
+      "priority": false,
+      "aliases": [
+        "SIX Financial Information"
+      ],
+      "note": "Explore financial-information, data-product and technology teams alongside market-infrastructure roles."
+    },
+    {
       "id": "smbc",
       "name": "SMBC",
       "type": "Bank",
@@ -3705,6 +4292,38 @@
       "collection_order": {
         "us-banks": 29
       }
+    },
+    {
+      "id": "ssc",
+      "name": "SS&C Technologies",
+      "type": "Financial data & services",
+      "roles": [
+        "Investment software",
+        "Fund services",
+        "Data engineering"
+      ],
+      "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies",
+      "evidence": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies",
+      "evidence_label": "Official careers source",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "data-services"
+      ],
+      "collection_priority": {
+        "data-services": 2
+      },
+      "collection_order": {
+        "data-services": 14
+      },
+      "priority": false,
+      "aliases": [
+        "SS&C",
+        "SS&C Advent",
+        "SS&C Eze"
+      ],
+      "note": "Compare investment-software, fund-services and technology functions on the official recruiting route."
     },
     {
       "id": "state-street",
@@ -4337,6 +4956,49 @@
       ],
       "priority_title": "Priority shortlist",
       "more_title": "More hedge funds & systematic managers"
+    },
+    {
+      "key": "data-services",
+      "slug": "financial-data-provider-careers",
+      "title": "20 financial data, index & analytics providers: careers links",
+      "short_title": "20 data & services firms",
+      "description": "Find careers at Bloomberg, S&P Global, MSCI, Moody’s, LSEG and other major financial data, index, ratings and market-services employers.",
+      "intro": "Finance careers extend beyond banks and investment funds. Explore the firms that supply market data, build indices, assess credit risk and run the software and infrastructure financial institutions use.",
+      "selection": "Twenty financial data, index, ratings, analytics and market-services employers. Brands within the same group are kept together, so Refinitiv and FTSE Russell appear under LSEG, and S&P indices and ratings appear under S&P Global.",
+      "priority_title": "Market data, indices & ratings",
+      "more_title": "Financial technology & market infrastructure",
+      "roles": [
+        [
+          "Research & financial analysis",
+          "Search for index research, methodology, credit analysis, valuation, risk and investment analytics."
+        ],
+        [
+          "Data, software & product",
+          "Search for data engineering, data science, software engineering, quantitative analytics and product management."
+        ],
+        [
+          "Client & business roles",
+          "Search for analytics consulting, implementation, sales, client solutions and relationship roles."
+        ]
+      ],
+      "faq": [
+        [
+          "Are these firms the same as banks or hedge funds?",
+          "They provide data, research, indices, ratings, technology or market services. The role can involve analysing finance without managing a trading book or investment fund."
+        ],
+        [
+          "Where should I look for FTSE Russell or Refinitiv roles?",
+          "Start with LSEG’s official careers site and search for the relevant brand, team or product."
+        ],
+        [
+          "Is an index-research job the same as quantitative trading?",
+          "No. Index work can focus on methodology, constituent rules, data and analytics. Quantitative trading roles focus on a different set of decisions and systems. Read the specific responsibilities."
+        ],
+        [
+          "Can I work here without being a trader?",
+          "Yes. Explore the actual research, data, engineering, product and client roles on each official careers site. Requirements depend on the job."
+        ]
+      ]
     }
   ]
 }
