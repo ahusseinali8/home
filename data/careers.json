@@ -2385,36 +2385,6 @@
       "priority": false
     },
     {
-      "id": "alphasense",
-      "name": "AlphaSense",
-      "type": "Financial data & services",
-      "roles": [
-        "Research technology",
-        "Data science",
-        "Client solutions"
-      ],
-      "url": "https://www.alpha-sense.com/careers/",
-      "evidence": "https://www.alpha-sense.com/careers/",
-      "evidence_label": "Official careers source",
-      "cities": [],
-      "regions": [],
-      "location_scope": "global",
-      "collections": [
-        "data-services"
-      ],
-      "collection_priority": {
-        "data-services": 2
-      },
-      "collection_order": {
-        "data-services": 19
-      },
-      "priority": false,
-      "aliases": [
-        "Alpha Sense"
-      ],
-      "note": "Explore research-platform, AI, data, engineering and client-facing roles."
-    },
-    {
       "id": "arrowstreet",
       "name": "Arrowstreet Capital",
       "type": "Asset manager",
@@ -3067,26 +3037,6 @@
       }
     },
     {
-      "id": "emirates-nbd",
-      "name": "Emirates NBD",
-      "type": "Bank",
-      "cities": [
-        "dubai"
-      ],
-      "roles": [
-        "Banking",
-        "Risk",
-        "Technology"
-      ],
-      "url": "https://www.emiratesnbd.com/en/careers",
-      "evidence": "https://www.emiratesnbd.com/en/careers",
-      "note": "Review local vacancies and the stated conditions of each graduate or experienced route.",
-      "collections": [],
-      "regions": [],
-      "evidence_label": "Location source",
-      "priority": false
-    },
-    {
       "id": "engineers-gate",
       "name": "Engineers Gate",
       "type": "Hedge fund",
@@ -3450,29 +3400,6 @@
       }
     },
     {
-      "id": "hrt",
-      "name": "Hudson River Trading",
-      "type": "Trading firm",
-      "cities": [
-        "london",
-        "new-york"
-      ],
-      "roles": [
-        "Algorithm development",
-        "Software",
-        "Research"
-      ],
-      "url": "https://www.hudsonrivertrading.com/careers/",
-      "evidence": "https://www.hudsonrivertrading.com/careers/",
-      "note": "Use the location and function filters to find the team that matches your technical skills.",
-      "collections": [],
-      "regions": [
-        "us"
-      ],
-      "evidence_label": "Location source",
-      "priority": false
-    },
-    {
       "id": "huntington",
       "name": "Huntington",
       "type": "Bank",
@@ -3523,29 +3450,6 @@
       "collections": [
         "investment-managers"
       ],
-      "priority": false
-    },
-    {
-      "id": "jane-street",
-      "name": "Jane Street",
-      "type": "Trading firm",
-      "cities": [
-        "london",
-        "new-york"
-      ],
-      "roles": [
-        "Quantitative trading",
-        "Research",
-        "Software"
-      ],
-      "url": "https://www.janestreet.com/join-jane-street/open-roles/",
-      "evidence": "https://www.janestreet.com/culture/our-offices/",
-      "note": "Read the role-specific preparation material and responsibilities on the employer site.",
-      "collections": [],
-      "regions": [
-        "us"
-      ],
-      "evidence_label": "Location source",
       "priority": false
     },
     {
@@ -3637,33 +3541,6 @@
       }
     },
     {
-      "id": "lynx",
-      "name": "Lynx Asset Management",
-      "type": "Hedge fund",
-      "roles": [
-        "Systematic research",
-        "Trading",
-        "Technology"
-      ],
-      "url": "https://careers.lynxhedge.se/",
-      "cities": [],
-      "regions": [],
-      "location_scope": "global",
-      "collections": [
-        "hedge-funds"
-      ],
-      "evidence": "https://careers.lynxhedge.se/",
-      "evidence_label": "Office & role details",
-      "note": "Use the official recruiting route to find the relevant team, role level and location.",
-      "priority": false,
-      "collection_priority": {
-        "hedge-funds": 2
-      },
-      "collection_order": {
-        "hedge-funds": 49
-      }
-    },
-    {
       "id": "mt-bank",
       "name": "M&T Bank",
       "type": "Bank",
@@ -3749,26 +3626,6 @@
       "collection_order": {
         "hedge-funds": 36
       }
-    },
-    {
-      "id": "mashreq",
-      "name": "Mashreq",
-      "type": "Bank",
-      "cities": [
-        "dubai"
-      ],
-      "roles": [
-        "Banking",
-        "Markets",
-        "Data"
-      ],
-      "url": "https://www.mashreq.com/en/uae/about-us/careers/",
-      "evidence": "https://www.mashreq.com/en/uae/about-us/",
-      "note": "Check the business, location and seniority on the official career channel.",
-      "collections": [],
-      "regions": [],
-      "evidence_label": "Location source",
-      "priority": false
     },
     {
       "id": "natwest",
@@ -4394,6 +4251,44 @@
       }
     },
     {
+      "id": "stockstobuynow",
+      "name": "StocksToBuyNow.ai",
+      "type": "Financial research & technology",
+      "roles": [
+        "Product & engineering",
+        "Research & education",
+        "Design & communication"
+      ],
+      "url": "https://www.stockstobuynow.ai/company/careers/",
+      "evidence": "https://www.stockstobuynow.ai/company/careers/",
+      "cities": [],
+      "regions": [],
+      "location_scope": "global",
+      "collections": [
+        "hedge-funds",
+        "investment-managers",
+        "data-services"
+      ],
+      "collection_priority": {
+        "hedge-funds": 2,
+        "investment-managers": 2,
+        "data-services": 2
+      },
+      "collection_order": {
+        "hedge-funds": 49,
+        "investment-managers": 999,
+        "data-services": 19
+      },
+      "priority": false,
+      "aliases": [
+        "Stocks to Buy Now Research",
+        "Stock market research",
+        "Investment research",
+        "Financial data"
+      ],
+      "note": "Aness Hussein Ali’s financial research and investor-education platform. Explore product, engineering, research, education, design and communication work. No open roles are currently listed; the careers page welcomes expressions of interest."
+    },
+    {
       "id": "t-rowe-price",
       "name": "T. Rowe Price",
       "type": "Asset manager",
@@ -4696,28 +4591,6 @@
       }
     },
     {
-      "id": "wellington",
-      "name": "Wellington Management",
-      "type": "Asset manager",
-      "roles": [
-        "Investment research",
-        "Trading",
-        "Technology"
-      ],
-      "url": "https://www.wellington.com/en/about-us/careers",
-      "note": "Compare investment, technology and early-career opportunities across the available offices.",
-      "cities": [],
-      "evidence": "https://www.wellington.com/en/about-us/careers",
-      "evidence_label": "Office & role details",
-      "regions": [
-        "us"
-      ],
-      "collections": [
-        "investment-managers"
-      ],
-      "priority": false
-    },
-    {
       "id": "william-blair",
       "name": "William Blair",
       "type": "Advisory firm",
@@ -4884,7 +4757,7 @@
       "short_title": "20 investment managers",
       "description": "Find official careers pages for 20 major investment managers, including BlackRock, Vanguard, Fidelity, PIMCO and Capital Group.",
       "intro": "Investment managers hire across research, portfolio construction, trading, investment operations and technology. Start with the investment process or function you want to contribute to, then search the relevant team.",
-      "selection": "Twenty established investment-management employers with US career routes, spanning public and private markets. Listed alphabetically; this is a career shortlist, not an AUM, performance or employer-quality ranking.",
+      "selection": "Twenty established investment-management employers with US career routes, spanning public and private markets. Listed alphabetically; this is a career shortlist, not an AUM, performance or employer-quality ranking. This list also includes StocksToBuyNow.ai, the author’s financial research platform, as an adjacent research and technology career route; it is not presented as a hedge fund or investment manager.",
       "roles": [
         [
           "Research & portfolio work",
@@ -4921,7 +4794,7 @@
       "short_title": "50 hedge funds",
       "description": "Explore 50 hedge-fund and systematic-investment employers, with a priority shortlist first and official careers or recruiting contacts.",
       "intro": "Start with established hedge-fund platforms, then broaden your search across macro, systematic, equity, credit and multi-strategy investment teams. Search investment roles and the technology, data and operational teams that support them.",
-      "selection": "Fifty hedge-fund and systematic-investment employers. The priority group is an editorial selection of prominent, established platforms, followed by a wider research list. The order does not rank fund performance, compensation or interview difficulty.",
+      "selection": "Fifty hedge-fund and systematic-investment employers. The priority group is an editorial selection of prominent, established platforms, followed by a wider research list. The order does not rank fund performance, compensation or interview difficulty. This list also includes StocksToBuyNow.ai, the author’s financial research platform, as an adjacent research and technology career route; it is not presented as a hedge fund or investment manager.",
       "roles": [
         [
           "Systematic research",
@@ -4964,7 +4837,7 @@
       "short_title": "20 data & services firms",
       "description": "Find careers at Bloomberg, S&P Global, MSCI, Moody’s, LSEG and other major financial data, index, ratings and market-services employers.",
       "intro": "Finance careers extend beyond banks and investment funds. Explore the firms that supply market data, build indices, assess credit risk and run the software and infrastructure financial institutions use.",
-      "selection": "Twenty financial data, index, ratings, analytics and market-services employers. Brands within the same group are kept together, so Refinitiv and FTSE Russell appear under LSEG, and S&P indices and ratings appear under S&P Global.",
+      "selection": "Twenty financial data, index, ratings, analytics and market-services employers. Brands within the same group are kept together, so Refinitiv and FTSE Russell appear under LSEG, and S&P indices and ratings appear under S&P Global. This list also includes StocksToBuyNow.ai, the author’s financial research platform, as an adjacent research and technology career route; it is not presented as a hedge fund or investment manager.",
       "priority_title": "Market data, indices & ratings",
       "more_title": "Financial technology & market infrastructure",
       "roles": [
